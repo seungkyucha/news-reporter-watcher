@@ -711,7 +711,17 @@
       "url": "https://n.news.naver.com/article/030/0003490918?type=journalists",
       "published_at": "2026-11-29T23:59:59+09:00",
       "sent_at": "2026-11-29T09:46:20.419822+09:00"
+    },
+    {
+      "id": "727c009dd596c6045f439177db2a4bbbb337a95785acddec4e670b03855b3503",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "넥슨 '템빨: 오버기어드', 출시 3일 만에 구글플레이 매출 1위",
+      "url": "https://n.news.naver.com/article/030/0003490945?type=journalists",
+      "published_at": "2026-11-29T23:59:59+09:00",
+      "sent_at": "2026-11-29T11:33:05.307121+09:00"
     }
   ],
-  "last_run_at": "2026-11-29T02:27:45.440160+00:00"
+  "last_run_at": "2026-11-29T02:32:50.198050+00:00"
 }
