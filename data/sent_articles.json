@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "1c02b1e1f2f43f568965cec854e1e85225857a354e32e0c51f6f48483fc655c6",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "'게임과 AI·모빌리티 융합' 지스타 폐막…20만1천명 방문",
-      "url": "https://n.news.naver.com/article/001/0016456975?type=journalists",
-      "published_at": "2026-11-22T19:10:38+09:00",
-      "sent_at": "2026-11-22T19:24:27.491386+09:00"
-    },
-    {
       "id": "d7b16524272b65e97a5bd76f154c7fa3bd39e9d978e3dc083b9cf5a25dba384e",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -723,5 +713,5 @@
       "sent_at": "2026-11-29T14:15:41.155211+09:00"
     }
   ],
-  "last_run_at": "2026-11-29T10:20:17.956503+00:00"
+  "last_run_at": "2026-11-29T10:25:35.709170+00:00"
 }
