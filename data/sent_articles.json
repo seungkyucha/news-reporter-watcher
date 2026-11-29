@@ -701,7 +701,17 @@
       "url": "https://n.news.naver.com/article/001/0016468719?type=journalists",
       "published_at": "2026-11-28T11:00:00+09:00",
       "sent_at": "2026-11-28T11:15:58.622645+09:00"
+    },
+    {
+      "id": "77535859cfb8a202582119e51cb2785c16f47dda57363c3e3e0098fae5637a77",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "지스타 다음은 AGF... 게임사, 서브컬처 팬덤 공략 나선다",
+      "url": "https://n.news.naver.com/article/030/0003490918?type=journalists",
+      "published_at": "2026-11-29T23:59:59+09:00",
+      "sent_at": "2026-11-29T09:46:20.419822+09:00"
     }
   ],
-  "last_run_at": "2026-11-29T00:41:00.114424+00:00"
+  "last_run_at": "2026-11-29T00:46:04.609319+00:00"
 }
