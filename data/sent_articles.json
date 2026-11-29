@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "138a4c866b86282e9e2ba2efbb8e67b4a84172cc6526bbc95299931f3d121ac3",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "'GTA6' 하루 만에 5조원대 팔렸다... 게임 넘어 엔터테인먼트 흥행史 새로 써",
-      "url": "https://n.news.naver.com/article/030/0003488255?type=journalists",
-      "published_at": "2026-11-22T23:59:59+09:00",
-      "sent_at": "2026-11-22T14:14:36.200032+09:00"
-    },
-    {
       "id": "71b3e32893b359a4ff534e30de3600bfc46373dc48fed8f53d8fa34d9355853e",
       "reporter": "박정은",
       "press": "전자신문",
@@ -731,7 +721,17 @@
       "url": "https://n.news.naver.com/article/030/0003490954?type=journalists",
       "published_at": "2026-11-29T11:41:11+09:00",
       "sent_at": "2026-11-29T11:53:26.241680+09:00"
+    },
+    {
+      "id": "e935ffe00e242f77f527c8148fedda4f9711d2967b1b0644c47da91e3ed2b6c7",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "[인사]연합뉴스TV",
+      "url": "https://n.news.naver.com/article/030/0003491003?type=journalists",
+      "published_at": "2026-11-29T23:59:59+09:00",
+      "sent_at": "2026-11-29T14:15:41.155211+09:00"
     }
   ],
-  "last_run_at": "2026-11-29T05:10:21.845978+00:00"
+  "last_run_at": "2026-11-29T05:15:26.439991+00:00"
 }
