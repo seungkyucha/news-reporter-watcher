@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "4ed92a49d6c6874f93b221d78d8902cfaa88fbacb3807c8965b2da05e7a7aa1c",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "GTA 돌풍에 기대감↑…前프로듀서 손잡은 스마일게이트 차기작은",
-      "url": "https://n.news.naver.com/article/001/0016459375?type=journalists",
-      "published_at": "2026-11-24T23:59:59+09:00",
-      "sent_at": "2026-11-24T06:16:43.167953+09:00"
-    },
-    {
       "id": "d0847475de328f85ba22f6c9243fc81c3866d7058f0c0b846b505de1876698fd",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -713,5 +703,5 @@
       "sent_at": "2026-11-30T19:06:47.027795+09:00"
     }
   ],
-  "last_run_at": "2026-11-30T21:11:44.523669+00:00"
+  "last_run_at": "2026-11-30T21:16:48.755804+00:00"
 }
