@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "1171b6364802eac0a43b3021e58d2f72d321dcdedddd385a8e4a8d867f6374fa",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "정연욱 “지스타 부산 지켜야... 대형 게임사 공백·숙박비 문제 풀겠다”",
-      "url": "https://n.news.naver.com/article/030/0003488794?type=journalists",
-      "published_at": "2026-11-23T18:59:13+09:00",
-      "sent_at": "2026-11-23T19:16:07.632255+09:00"
-    },
-    {
       "id": "4ed92a49d6c6874f93b221d78d8902cfaa88fbacb3807c8965b2da05e7a7aa1c",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -723,5 +713,5 @@
       "sent_at": "2026-11-30T19:06:47.027795+09:00"
     }
   ],
-  "last_run_at": "2026-11-30T10:11:50.958476+00:00"
+  "last_run_at": "2026-11-30T10:16:55.038117+00:00"
 }
