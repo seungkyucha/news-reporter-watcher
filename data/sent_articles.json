@@ -711,7 +711,17 @@
       "url": "https://n.news.naver.com/article/001/0016471522?type=journalists",
       "published_at": "2026-11-30T14:21:34+09:00",
       "sent_at": "2026-11-30T14:32:39.491362+09:00"
+    },
+    {
+      "id": "b7d5b364b54d36967e0ba36237a313edfe053df311dd3abe296f1474fe0e3253",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "게임 제작비 세액공제 첫발... 중소 게임사 제작비 10% 돌려받는다",
+      "url": "https://n.news.naver.com/article/030/0003491578?type=journalists",
+      "published_at": "2026-11-30T18:52:09+09:00",
+      "sent_at": "2026-11-30T19:06:47.027795+09:00"
     }
   ],
-  "last_run_at": "2026-11-30T10:01:38.088180+00:00"
+  "last_run_at": "2026-11-30T10:06:43.006737+00:00"
 }
