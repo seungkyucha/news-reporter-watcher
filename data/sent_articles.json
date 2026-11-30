@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "f33d9f42520a798b51a93762f5ac8acbaecdff6a8116610a0920ddb6fefde5f1",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "게임위, 확률형 아이템 피해구제 18건 성사... 보상 범위 1만명으로 확대",
-      "url": "https://n.news.naver.com/article/030/0003488641?type=journalists",
-      "published_at": "2026-11-23T14:44:10+09:00",
-      "sent_at": "2026-11-23T14:57:14.914698+09:00"
-    },
-    {
       "id": "1171b6364802eac0a43b3021e58d2f72d321dcdedddd385a8e4a8d867f6374fa",
       "reporter": "박정은",
       "press": "전자신문",
@@ -723,5 +713,5 @@
       "sent_at": "2026-11-30T14:32:39.491362+09:00"
     }
   ],
-  "last_run_at": "2026-11-30T05:52:55.439438+00:00"
+  "last_run_at": "2026-11-30T05:57:59.619574+00:00"
 }
