@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "d7b16524272b65e97a5bd76f154c7fa3bd39e9d978e3dc083b9cf5a25dba384e",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "엔씨 '아이온2' 1주년 기념 앨범 발매…49곡 수록",
-      "url": "https://n.news.naver.com/article/001/0016457469?type=journalists",
-      "published_at": "2026-11-23T10:00:22+09:00",
-      "sent_at": "2026-11-23T10:12:48.143406+09:00"
-    },
-    {
       "id": "f0592c5ec34964e1e5032fa4cf876d94aa297de6d2ce2ab7284d2b23cbabd9ff",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -723,5 +713,5 @@
       "sent_at": "2026-11-30T09:53:11.881417+09:00"
     }
   ],
-  "last_run_at": "2026-11-30T01:08:23.257929+00:00"
+  "last_run_at": "2026-11-30T01:13:27.985705+00:00"
 }
