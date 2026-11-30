@@ -721,7 +721,17 @@
       "url": "https://n.news.naver.com/article/001/0016470807?type=journalists",
       "published_at": "2026-11-30T10:51:20+09:00",
       "sent_at": "2026-11-30T11:04:36.829864+09:00"
+    },
+    {
+      "id": "f7f9eac3d86a61b69bb4d7289cd11f53146f339564196de75bc0d4c88b1793e7",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "GTA 6 'PC 해적판', 저작권 신고에도 완성 눈앞…90% 이상 진척",
+      "url": "https://n.news.naver.com/article/001/0016471522?type=journalists",
+      "published_at": "2026-11-30T14:21:34+09:00",
+      "sent_at": "2026-11-30T14:32:39.491362+09:00"
     }
   ],
-  "last_run_at": "2026-11-30T05:27:29.257560+00:00"
+  "last_run_at": "2026-11-30T05:32:33.224905+00:00"
 }
