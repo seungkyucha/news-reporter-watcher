@@ -691,7 +691,17 @@
       "url": "https://n.news.naver.com/article/030/0003491578?type=journalists",
       "published_at": "2026-11-30T18:52:09+09:00",
       "sent_at": "2026-11-30T19:06:47.027795+09:00"
+    },
+    {
+      "id": "0b5f151ca56dcd71c186cb69efe655fac0ce68b7ed72961ccce6d7c596d1046b",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "[단독]넥슨, 김창섭 메이플본부장 선임...'메이플' IP 지휘 맡긴다",
+      "url": "https://n.news.naver.com/article/030/0003491731?type=journalists",
+      "published_at": "2026-12-01T23:59:59+09:00",
+      "sent_at": "2026-12-01T10:46:31.823462+09:00"
     }
   ],
-  "last_run_at": "2026-12-01T01:41:12.115596+00:00"
+  "last_run_at": "2026-12-01T01:46:16.360179+00:00"
 }
