@@ -1,36 +1,6 @@
 {
   "sent": [
     {
-      "id": "f434d034bfd153491517b9056071ebf89912870f45949335bb1f4d024cf9327d",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "“문화재 보호에 진심”... 라이엇 게임즈, 고려불화 '아미타팔대보살도' 보존처리 지원",
-      "url": "https://n.news.naver.com/article/030/0003488986?type=journalists",
-      "published_at": "2026-11-24T23:59:59+09:00",
-      "sent_at": "2026-11-24T11:17:10.981071+09:00"
-    },
-    {
-      "id": "56094bfc644854def5a2804b8f42c2d743ed5214c7553b4d4df57f9d608822fb",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "위메이드플레이 플레이링스, 서브컬처 신작 '소울시프트 리:본' 한·일·대만 출시",
-      "url": "https://n.news.naver.com/article/030/0003488984?type=journalists",
-      "published_at": "2026-11-24T23:59:59+09:00",
-      "sent_at": "2026-11-24T11:17:23.310581+09:00"
-    },
-    {
-      "id": "99cf652ef22024c8562813195f03b006a42cf3a5f68d0905dd0a3f291b44d643",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "아이언메이스 '다크 앤 다커', 지스타 2026서 1000명 체험",
-      "url": "https://n.news.naver.com/article/030/0003488983?type=journalists",
-      "published_at": "2026-11-24T10:56:17+09:00",
-      "sent_at": "2026-11-24T11:17:26.068046+09:00"
-    },
-    {
       "id": "70993c575feb172527a577c6daaf4d6cf0289e89e2aaf90bf5d4127b9929e322",
       "reporter": "박정은",
       "press": "전자신문",
@@ -683,5 +653,5 @@
       "sent_at": "2026-12-01T11:06:59.393948+09:00"
     }
   ],
-  "last_run_at": "2026-12-01T02:17:06.550021+00:00"
+  "last_run_at": "2026-12-01T02:22:11.912324+00:00"
 }
