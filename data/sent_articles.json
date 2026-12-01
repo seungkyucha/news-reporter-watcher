@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "a64ccc54d1ecce39df8d4a663ffe0af3498aaf16e14cdcd0bfc837cf9832e618",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "네오위즈, 스웨덴 윈터킵의 신작 전략게임 글로벌 배급 맡는다",
-      "url": "https://n.news.naver.com/article/001/0016461720?type=journalists",
-      "published_at": "2026-11-25T08:38:58+09:00",
-      "sent_at": "2026-11-25T08:53:13.908829+09:00"
-    },
-    {
       "id": "58110b694b9f4c014256390cf5b3e9521c30b034586bb6929387f4ffad501e4d",
       "reporter": "박정은",
       "press": "전자신문",
@@ -673,5 +663,5 @@
       "sent_at": "2026-12-01T16:43:00.915821+09:00"
     }
   ],
-  "last_run_at": "2026-12-01T23:48:20.740923+00:00"
+  "last_run_at": "2026-12-01T23:53:25.215459+00:00"
 }
