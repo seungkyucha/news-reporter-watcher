@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "d04a136e59642e0a1cf513b54f79142102a214b846f78b7c32efde10562b55ec",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "모노플로우, 오픈AI '챗GPT 엔터프라이즈' 등록 파트너 선정",
-      "url": "https://n.news.naver.com/article/030/0003489258?type=journalists",
-      "published_at": "2026-11-24T17:12:15+09:00",
-      "sent_at": "2026-11-24T17:23:50.874400+09:00"
-    },
-    {
       "id": "82a1c4556588a27c04bba4c634fd28694c7c04abe53c914500e12925bfcbc30d",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -693,5 +683,5 @@
       "sent_at": "2026-12-01T16:43:00.915821+09:00"
     }
   ],
-  "last_run_at": "2026-12-01T08:18:46.675523+00:00"
+  "last_run_at": "2026-12-01T08:23:50.250931+00:00"
 }
