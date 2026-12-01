@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "id": "6a9d8065a85b6b02bf091076f6e94a4362c176db3ef7efebd69688187dca1e60",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "학산문화사, AGF 2026서 '윈터 페스타'... 인기 IP·원화 전시 선봬",
-      "url": "https://n.news.naver.com/article/030/0003489015?type=journalists",
-      "published_at": "2026-11-24T11:23:15+09:00",
-      "sent_at": "2026-11-24T11:32:55.039822+09:00"
-    },
-    {
-      "id": "5bc1df23f1c7a8427d4d636a9b420dabafc9be39d810ba2c4c081f66fc4077f6",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "게임 '국가전략콘텐츠자산' 지정 추진... 국회서 정책토론회",
-      "url": "https://n.news.naver.com/article/030/0003489008?type=journalists",
-      "published_at": "2026-11-24T23:59:59+09:00",
-      "sent_at": "2026-11-24T11:33:07.181494+09:00"
-    },
-    {
       "id": "7d6e75c5ce55a03c91328595b5023f4e68bc3d8016c243b0d2b3a4039524aa44",
       "reporter": "박정은",
       "press": "전자신문",
@@ -643,5 +623,5 @@
       "sent_at": "2026-12-01T11:06:59.393948+09:00"
     }
   ],
-  "last_run_at": "2026-12-01T02:32:20.961090+00:00"
+  "last_run_at": "2026-12-01T02:37:25.510310+00:00"
 }
