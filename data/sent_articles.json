@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "82a1c4556588a27c04bba4c634fd28694c7c04abe53c914500e12925bfcbc30d",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "GTA 6, 해킹으로 비공식 PC판 뚫려…AI로 파일 변조해 이식",
-      "url": "https://n.news.naver.com/article/001/0016461478?type=journalists",
-      "published_at": "2026-11-24T20:43:59+09:00",
-      "sent_at": "2026-11-24T20:57:09.814662+09:00"
-    },
-    {
       "id": "a64ccc54d1ecce39df8d4a663ffe0af3498aaf16e14cdcd0bfc837cf9832e618",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -683,5 +673,5 @@
       "sent_at": "2026-12-01T16:43:00.915821+09:00"
     }
   ],
-  "last_run_at": "2026-12-01T11:56:30.978727+00:00"
+  "last_run_at": "2026-12-01T12:01:35.732146+00:00"
 }
