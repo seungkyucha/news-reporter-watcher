@@ -681,7 +681,17 @@
       "url": "https://n.news.naver.com/article/030/0003491798?type=journalists",
       "published_at": "2026-12-01T12:06:14+09:00",
       "sent_at": "2026-12-01T12:24:07.691451+09:00"
+    },
+    {
+      "id": "36406da7baea2113fc739a4805171269330548f31ad875a95307ae59917b06e8",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "크래프톤, AI 신사업에 5270억원 투자... 데이터센터 자회사 설립",
+      "url": "https://n.news.naver.com/article/030/0003491999?type=journalists",
+      "published_at": "2026-12-01T23:59:59+09:00",
+      "sent_at": "2026-12-01T16:43:00.915821+09:00"
     }
   ],
-  "last_run_at": "2026-12-01T07:37:43.103414+00:00"
+  "last_run_at": "2026-12-01T07:42:47.142584+00:00"
 }
