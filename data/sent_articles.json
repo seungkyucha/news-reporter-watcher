@@ -701,7 +701,17 @@
       "url": "https://n.news.naver.com/article/030/0003491731?type=journalists",
       "published_at": "2026-12-01T23:59:59+09:00",
       "sent_at": "2026-12-01T10:46:31.823462+09:00"
+    },
+    {
+      "id": "0c2712e1b9d7dd18a7b4f1f8fa3ec339811b0085f2efffe82911dd8c1ba2dd51",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "국내 게임 종사자 절반 이상 \"AI 기술 고도화로 고용 불안정\"",
+      "url": "https://n.news.naver.com/article/001/0016473279?type=journalists",
+      "published_at": "2026-12-01T10:39:04+09:00",
+      "sent_at": "2026-12-01T10:51:41.381201+09:00"
     }
   ],
-  "last_run_at": "2026-12-01T01:46:16.360179+00:00"
+  "last_run_at": "2026-12-01T01:51:35.019909+00:00"
 }
