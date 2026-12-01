@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "70993c575feb172527a577c6daaf4d6cf0289e89e2aaf90bf5d4127b9929e322",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "국립중앙도서관-저작권위, 생성형 AI 시대 도서관 저작권 교육 정례화",
-      "url": "https://n.news.naver.com/article/030/0003488999?type=journalists",
-      "published_at": "2026-11-24T23:59:59+09:00",
-      "sent_at": "2026-11-24T11:27:47.533097+09:00"
-    },
-    {
       "id": "6a9d8065a85b6b02bf091076f6e94a4362c176db3ef7efebd69688187dca1e60",
       "reporter": "박정은",
       "press": "전자신문",
@@ -653,5 +643,5 @@
       "sent_at": "2026-12-01T11:06:59.393948+09:00"
     }
   ],
-  "last_run_at": "2026-12-01T02:27:16.748815+00:00"
+  "last_run_at": "2026-12-01T02:32:20.961090+00:00"
 }
