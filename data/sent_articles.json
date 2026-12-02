@@ -651,7 +651,17 @@
       "url": "https://n.news.naver.com/article/030/0003491999?type=journalists",
       "published_at": "2026-12-01T23:59:59+09:00",
       "sent_at": "2026-12-01T16:43:00.915821+09:00"
+    },
+    {
+      "id": "6141cf8a614786bdf3e591733e50057914741e7c80ca48dc407190e86c37e19f",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "스마일게이트 퓨처랩, 첫 기획전시 '비버 클로즈업' 개최",
+      "url": "https://n.news.naver.com/article/001/0016475642?type=journalists",
+      "published_at": "2026-12-02T23:59:59+09:00",
+      "sent_at": "2026-12-02T10:14:56.375621+09:00"
     }
   ],
-  "last_run_at": "2026-12-02T01:09:30.379008+00:00"
+  "last_run_at": "2026-12-02T01:14:33.755794+00:00"
 }
