@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "1a5507cc24ff17fccb28235dd8cee6f198a0260ffbb9c1bbbc7d049e3be588ac",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "게임 '국가전략콘텐츠자산 1호' 추진... 김성회, 게임산업 특별법 2건 발의",
-      "url": "https://n.news.naver.com/article/030/0003489592?type=journalists",
-      "published_at": "2026-11-25T11:58:16+09:00",
-      "sent_at": "2026-11-25T12:16:58.465163+09:00"
-    },
-    {
       "id": "29a854d0b73566d7fe861db1de1903e7ef38afc3652d68e14d99fa0822e3d9c5",
       "reporter": "박정은",
       "press": "전자신문",
@@ -613,5 +603,5 @@
       "sent_at": "2026-12-02T12:16:32.937389+09:00"
     }
   ],
-  "last_run_at": "2026-12-02T03:16:28.841316+00:00"
+  "last_run_at": "2026-12-02T03:21:35.409104+00:00"
 }
