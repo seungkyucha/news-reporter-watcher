@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "6d0bf51b6c5a327b95011e67c93c70bb35bcafe08b8dda4366ae63542da44b86",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "넥슨, 신작 MMORPG '템빨: 오버기어드' 정식 출시",
-      "url": "https://n.news.naver.com/article/001/0016464152?type=journalists",
-      "published_at": "2026-11-26T08:09:01+09:00",
-      "sent_at": "2026-11-26T08:22:18.734940+09:00"
-    },
-    {
       "id": "cbd1c9b1ba696f7ff4507edb8c397ec88685bf9c02f63ca8dfa7979da7f68d61",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -633,5 +623,5 @@
       "sent_at": "2026-12-02T23:23:14.541055+09:00"
     }
   ],
-  "last_run_at": "2026-12-02T23:19:23.062591+00:00"
+  "last_run_at": "2026-12-02T23:24:27.258759+00:00"
 }
