@@ -671,7 +671,17 @@
       "url": "https://n.news.naver.com/article/030/0003492445?type=journalists",
       "published_at": "2026-12-02T14:58:18+09:00",
       "sent_at": "2026-12-02T15:15:11.281073+09:00"
+    },
+    {
+      "id": "79d41d6ff99336e945f8e949f7782597be4b973d266ff33a33033488865b044f",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "KeSPA, 'e스포츠 명예의 전당' 팬 투표 진행",
+      "url": "https://n.news.naver.com/article/001/0016476682?type=journalists",
+      "published_at": "2026-12-02T15:07:45+09:00",
+      "sent_at": "2026-12-02T15:25:22.802418+09:00"
     }
   ],
-  "last_run_at": "2026-12-02T06:20:14.081916+00:00"
+  "last_run_at": "2026-12-02T06:25:18.038277+00:00"
 }
