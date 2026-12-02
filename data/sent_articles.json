@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "04ce0e17c1125e7ecd6662c624855300d4cb2cb865ff31c5d760f1409ba76828",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "엔씨, '아스트라에 오라티오' AGF 2026 특설 페이지 개설",
-      "url": "https://n.news.naver.com/article/001/0016462926?type=journalists",
-      "published_at": "2026-11-25T23:59:59+09:00",
-      "sent_at": "2026-11-25T15:05:15.982194+09:00"
-    },
-    {
       "id": "45c7e7b6a88c8f2d913942f678e12f982d1a769b2cc6d7ca06b976af2f1cdbb7",
       "reporter": "박정은",
       "press": "전자신문",
@@ -653,5 +643,5 @@
       "sent_at": "2026-12-02T12:42:32.402382+09:00"
     }
   ],
-  "last_run_at": "2026-12-02T06:04:43.118528+00:00"
+  "last_run_at": "2026-12-02T06:09:47.180747+00:00"
 }
