@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "1250d76eaca821bd2e3ba75287072beaa301dd84eda613882f42e5480966d8ae",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "넥슨재단, '개원 10주년' 넥슨어린이재활병원에 운영기금 전달",
-      "url": "https://n.news.naver.com/article/001/0016466176?type=journalists",
-      "published_at": "2026-11-26T23:59:59+09:00",
-      "sent_at": "2026-11-26T16:05:50.642615+09:00"
-    },
-    {
       "id": "0515ad9e24148062607f69eefa439238061b39624aa3b876cdef58f6f23adfde",
       "reporter": "서정근",
       "press": "MTN",
@@ -725,5 +715,5 @@
       "sent_at": "2026-12-03T15:47:05.422029+09:00"
     }
   ],
-  "last_run_at": "2026-12-03T07:02:17.649364+00:00"
+  "last_run_at": "2026-12-03T07:07:21.662453+00:00"
 }
