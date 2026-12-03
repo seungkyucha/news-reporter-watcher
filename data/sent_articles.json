@@ -621,7 +621,17 @@
       "url": "https://n.news.naver.com/article/030/0003492640?type=journalists",
       "published_at": "2026-12-02T23:14:19+09:00",
       "sent_at": "2026-12-02T23:23:14.541055+09:00"
+    },
+    {
+      "id": "c13d9e4a58ba9cfc5ea4cc4845ada595794769158f715ccf3e96a96ab9e6e7b6",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "스마일게이트, 'GTA' 만든 댄 하우저와 협력 확대... SF 트리플A 신작 퍼블리싱",
+      "url": "https://n.news.naver.com/article/030/0003492684?type=journalists",
+      "published_at": "2026-12-03T09:27:16+09:00",
+      "sent_at": "2026-12-03T09:45:41.228923+09:00"
     }
   ],
-  "last_run_at": "2026-12-03T00:40:31.780936+00:00"
+  "last_run_at": "2026-12-03T00:45:36.152080+00:00"
 }
