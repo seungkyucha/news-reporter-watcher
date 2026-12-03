@@ -631,7 +631,17 @@
       "url": "https://n.news.naver.com/article/030/0003492684?type=journalists",
       "published_at": "2026-12-03T09:27:16+09:00",
       "sent_at": "2026-12-03T09:45:41.228923+09:00"
+    },
+    {
+      "id": "6b3fc0fc17f97922da89e749c33017f99ba63746f26a6673bb9548ff1ae13bea",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "[리뷰] 테스트 시작한 '엠버스 오브 더 언크라운드'…방향성은 모호",
+      "url": "https://n.news.naver.com/article/001/0016478207?type=journalists",
+      "published_at": "2026-12-03T11:00:05+09:00",
+      "sent_at": "2026-12-03T11:17:05.479005+09:00"
     }
   ],
-  "last_run_at": "2026-12-03T02:11:54.046021+00:00"
+  "last_run_at": "2026-12-03T02:16:58.539492+00:00"
 }
