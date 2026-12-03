@@ -713,7 +713,17 @@
       "url": "https://n.news.naver.com/article/030/0003492994?type=journalists",
       "published_at": "2026-12-03T15:28:17+09:00",
       "sent_at": "2026-12-03T15:47:05.422029+09:00"
+    },
+    {
+      "id": "3ea36665294d2eae4ce411f36f15aa13a7f0c1ba504bb47fa5ca2099530b872d",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "펄어비스, '도깨비' 개발 본격화... 차기 신작 3~4종도 준비",
+      "url": "https://n.news.naver.com/article/030/0003493128?type=journalists",
+      "published_at": "2026-12-03T19:13:09+09:00",
+      "sent_at": "2026-12-03T19:25:43.721095+09:00"
     }
   ],
-  "last_run_at": "2026-12-03T10:20:34.638215+00:00"
+  "last_run_at": "2026-12-03T10:25:39.676030+00:00"
 }
