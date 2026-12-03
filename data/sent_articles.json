@@ -633,7 +633,17 @@
       "url": "https://news.mtn.co.kr/article/2026120311362026658",
       "published_at": "Thu, 03 Dec 2026 11:46:00 +0900",
       "sent_at": "2026-12-03T11:47:33.423076+09:00"
+    },
+    {
+      "id": "816562f365d21dedde08b0b7054d6bf0d817e18c9fe8cabbc8df0dffc0e387c1",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "넥슨·삼성전자, 게임과 일상 경계 허문다... '플레이커넥트' 첫 공개",
+      "url": "https://n.news.naver.com/article/030/0003492879?type=journalists",
+      "published_at": "2026-12-03T13:40:14+09:00",
+      "sent_at": "2026-12-03T13:54:40.996135+09:00"
     }
   ],
-  "last_run_at": "2026-12-03T04:49:32.286304+00:00"
+  "last_run_at": "2026-12-03T04:54:36.631105+00:00"
 }
