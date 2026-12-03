@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "c7115bee40f7b8f419197992458af29b1f97ec2a4bdd41d22ccbb28ca33e2c17",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "배틀그라운드 모바일, 튀르키예서 최상위 국제대회 개막",
-      "url": "https://n.news.naver.com/article/001/0016465963?type=journalists",
-      "published_at": "2026-11-26T23:59:59+09:00",
-      "sent_at": "2026-11-26T15:34:57.717873+09:00"
-    },
-    {
       "id": "03bd3b7c3b3037ae16bcc0959cd492787f23d1add743c79be5a4fae5d6810907",
       "reporter": "박정은",
       "press": "전자신문",
@@ -713,7 +703,17 @@
       "url": "https://n.news.naver.com/article/030/0003492978?type=journalists",
       "published_at": "2026-12-03T15:07:14+09:00",
       "sent_at": "2026-12-03T15:26:30.060222+09:00"
+    },
+    {
+      "id": "2c06fa0c990f5b19206a2759ccf3c19700249ad28610dd1d29450233c148951c",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "컴투스홀딩스, '놈' IP 신작 3종 출시... 퍼즐·방치형·러닝 액션으로 확장",
+      "url": "https://n.news.naver.com/article/030/0003492992?type=journalists",
+      "published_at": "2026-12-03T15:20:10+09:00",
+      "sent_at": "2026-12-03T15:36:41.371851+09:00"
     }
   ],
-  "last_run_at": "2026-12-03T06:31:33.516228+00:00"
+  "last_run_at": "2026-12-03T06:36:37.396876+00:00"
 }
