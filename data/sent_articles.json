@@ -623,7 +623,17 @@
       "url": "https://n.news.naver.com/article/030/0003492879?type=journalists",
       "published_at": "2026-12-03T13:40:14+09:00",
       "sent_at": "2026-12-03T13:54:40.996135+09:00"
+    },
+    {
+      "id": "22869d2ba981c8d2097a4de9347c2a5e4a29d0828acf6af4e17ee2e931bde915",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "게임업계 4개 협회 “제작비 세액공제 환영... 투자·일자리 확대로 보답”",
+      "url": "https://n.news.naver.com/article/030/0003492934?type=journalists",
+      "published_at": "2026-12-03T14:23:11+09:00",
+      "sent_at": "2026-12-03T14:35:18.478991+09:00"
     }
   ],
-  "last_run_at": "2026-12-03T05:30:09.950848+00:00"
+  "last_run_at": "2026-12-03T05:35:14.274470+00:00"
 }
