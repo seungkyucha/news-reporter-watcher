@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "id": "8d0772d718e1a4c2d81a62f0b4c197ab5b611681fcbb8eccdb4fddaf22549148",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "엠게임 '귀혼키우기', 출시 이틀 만에 양대 마켓 인기 1위",
-      "url": "https://n.news.naver.com/article/030/0003490302?type=journalists",
-      "published_at": "2026-11-26T23:59:59+09:00",
-      "sent_at": "2026-11-26T14:23:11.158939+09:00"
-    },
-    {
-      "id": "569b221026b684767d77d2e627e7ff930f20c673df309caec94d3e2c8613bbdd",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "아이언메이스, '다크 앤 다커' e스포츠 실험 확대... 경기게임대전 10만명 시청",
-      "url": "https://n.news.naver.com/article/030/0003490301?type=journalists",
-      "published_at": "2026-11-26T14:13:09+09:00",
-      "sent_at": "2026-11-26T14:23:13.599357+09:00"
-    },
-    {
       "id": "2b87f8da6090fc1d132b72927079b530d38d4323cf2d78057a7c8119ac492b47",
       "reporter": "박정은",
       "press": "전자신문",
@@ -645,5 +625,5 @@
       "sent_at": "2026-12-03T13:54:40.996135+09:00"
     }
   ],
-  "last_run_at": "2026-12-03T05:20:01.716051+00:00"
+  "last_run_at": "2026-12-03T05:25:05.878284+00:00"
 }
