@@ -633,7 +633,17 @@
       "url": "https://n.news.naver.com/article/030/0003492934?type=journalists",
       "published_at": "2026-12-03T14:23:11+09:00",
       "sent_at": "2026-12-03T14:35:18.478991+09:00"
+    },
+    {
+      "id": "e89a57dd0a34d72cd202cb455917394debdb027f139e6207986a1de9d92f0904",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "스마일게이트 희망스튜디오, AGF 2026서 결식아동 지원 기부 이벤트",
+      "url": "https://n.news.naver.com/article/030/0003492939?type=journalists",
+      "published_at": "2026-12-03T14:27:08+09:00",
+      "sent_at": "2026-12-03T14:45:30.783156+09:00"
     }
   ],
-  "last_run_at": "2026-12-03T05:40:22.397240+00:00"
+  "last_run_at": "2026-12-03T05:45:26.474376+00:00"
 }
