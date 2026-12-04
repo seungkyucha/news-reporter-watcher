@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "3bc0176dc63c2efbecf20c2e5c79e247b983905e59bbe06581afbefe60ada7b2",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "한편의 느와르 보는 듯…세가 '스트레인저 댄 헤븐' 해보니",
-      "url": "https://n.news.naver.com/article/001/0016467948?type=journalists",
-      "published_at": "2026-11-27T15:08:02+09:00",
-      "sent_at": "2026-11-27T15:22:56.393049+09:00"
-    },
-    {
       "id": "a86297908d938ba263293a20554be94830ee422cb5bdd9e48b8c52c5e0669552",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -653,5 +643,5 @@
       "sent_at": "2026-12-03T19:35:56.562266+09:00"
     }
   ],
-  "last_run_at": "2026-12-04T06:19:31.485608+00:00"
+  "last_run_at": "2026-12-04T06:24:35.562603+00:00"
 }
