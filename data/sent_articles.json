@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "3e8ae6212cfdb3af03464503f4c5b320e2136227f81a4f2728ac782fd367d0a1",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "스마일게이트, '데드 어카운트' 게임 동남아서 사전 출시",
-      "url": "https://n.news.naver.com/article/001/0016467479?type=journalists",
-      "published_at": "2026-11-27T23:59:59+09:00",
-      "sent_at": "2026-11-27T11:49:33.349184+09:00"
-    },
-    {
       "id": "bf4931c5e1f907eb6645e2a1261493f506c6cc9ae55631f67e21f9ced2ac8f99",
       "reporter": "박정은",
       "press": "전자신문",
@@ -693,5 +683,5 @@
       "sent_at": "2026-12-03T19:35:56.562266+09:00"
     }
   ],
-  "last_run_at": "2026-12-04T02:46:03.955575+00:00"
+  "last_run_at": "2026-12-04T02:51:08.460660+00:00"
 }
