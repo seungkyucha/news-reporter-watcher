@@ -641,7 +641,19 @@
       "url": "https://n.news.naver.com/article/030/0003493136?type=journalists",
       "published_at": "2026-12-03T19:24:14+09:00",
       "sent_at": "2026-12-03T19:35:56.562266+09:00"
+    },
+    {
+      "id": "1bf5013b1f9759bbbbc191d1567439e5c789cfc32a35fa4b0229e6b8f5ff17f7",
+      "reporter": "서정근",
+      "press": "MTN",
+      "extra_channels": [
+        "seo"
+      ],
+      "title": "[단독]엔씨, 대기발령자 이어 플랫폼 조직 일부도 권고사직",
+      "url": "https://news.mtn.co.kr/article/2026120414570594328",
+      "published_at": "Fri, 04 Dec 2026 19:20:00 +0900",
+      "sent_at": "2026-12-04T19:23:16.595838+09:00"
     }
   ],
-  "last_run_at": "2026-12-04T10:18:07.967566+00:00"
+  "last_run_at": "2026-12-04T10:23:12.283299+00:00"
 }
