@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "id": "a046eff6832fb522182622565b0669a250c3150e1c1a619ca540b00f493fc31a",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "아이템매니아, '템빨: 오버기어드' 출시 기념 거래 수수료 무료 이벤트",
-      "url": "https://n.news.naver.com/article/030/0003490620?type=journalists",
-      "published_at": "2026-11-27T23:59:59+09:00",
-      "sent_at": "2026-11-27T10:17:28.969182+09:00"
-    },
-    {
-      "id": "fa517accd8be5418fc31c27c9c3e754df5d0dd434cb1c30ec09da1403d7ff1f5",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "5민랩, 신작 '세계허구관리연맹: WPCA' 첫 알파 테스트 참가자 모집",
-      "url": "https://n.news.naver.com/article/030/0003490619?type=journalists",
-      "published_at": "2026-11-27T23:59:59+09:00",
-      "sent_at": "2026-11-27T10:17:41.899962+09:00"
-    },
-    {
       "id": "f810864fe2f0fcb2f1d43f8ea4f0946bb88017df4a45309b290e097ff5a733a2",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -723,5 +703,5 @@
       "sent_at": "2026-12-03T19:35:56.562266+09:00"
     }
   ],
-  "last_run_at": "2026-12-04T01:14:41.447946+00:00"
+  "last_run_at": "2026-12-04T01:19:45.849151+00:00"
 }
