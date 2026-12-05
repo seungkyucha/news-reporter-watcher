@@ -673,7 +673,37 @@
       "url": "https://n.news.naver.com/article/030/0003493515?type=journalists",
       "published_at": "2026-12-05T10:00:09+09:00",
       "sent_at": "2026-12-05T10:16:19.078587+09:00"
+    },
+    {
+      "id": "9aa0a4fe66d4c9f681d7b8d6a2f1aca48c9dfe04f7754fd8a5f2a697c2407f27",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "스마일게이트, '카오스 제로 나이트메어'·'미래시' 팬덤 공략",
+      "url": "https://n.news.naver.com/article/030/0003493521?type=journalists",
+      "published_at": "2026-12-05T10:42:15+09:00",
+      "sent_at": "2026-12-05T10:56:56.583534+09:00"
+    },
+    {
+      "id": "24ad2bfa7e911f543367e71e949cd817d87d05ff27e886323155de2d3cadda78",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "호요버스, 생활 시뮬레이션 신작 '쁘띠플래닛' 글로벌 출시",
+      "url": "https://n.news.naver.com/article/030/0003493520?type=journalists",
+      "published_at": "2026-12-05T10:41:10+09:00",
+      "sent_at": "2026-12-05T10:56:59.211546+09:00"
+    },
+    {
+      "id": "b81e38298d0c9b41e8880e579f44e55c9d72b460d85de01efb9e594a7a6acc87",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "조이시티, 5대5 축구 게임 '프리스타일 풋볼 2' 글로벌 정식 출시",
+      "url": "https://n.news.naver.com/article/030/0003493519?type=journalists",
+      "published_at": "2026-12-05T10:40:15+09:00",
+      "sent_at": "2026-12-05T10:57:02.968181+09:00"
     }
   ],
-  "last_run_at": "2026-12-05T01:51:47.827511+00:00"
+  "last_run_at": "2026-12-05T01:56:51.991176+00:00"
 }
