@@ -653,7 +653,17 @@
       "url": "https://news.mtn.co.kr/article/2026120414570594328",
       "published_at": "Fri, 04 Dec 2026 19:20:00 +0900",
       "sent_at": "2026-12-04T19:23:16.595838+09:00"
+    },
+    {
+      "id": "bdf49f708fe656d8937fcad67ce028ef8940e8a1f658c3540af8818c57761e01",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "엔씨 '아스트라에 오라티오', 내년 1분기 글로벌 출격... 연재형 콘텐츠로 팬덤 구축",
+      "url": "https://n.news.naver.com/article/030/0003493514?type=journalists",
+      "published_at": "2026-12-05T09:52:14+09:00",
+      "sent_at": "2026-12-05T10:06:06.686034+09:00"
     }
   ],
-  "last_run_at": "2026-12-05T01:00:57.837510+00:00"
+  "last_run_at": "2026-12-05T01:06:01.959724+00:00"
 }
