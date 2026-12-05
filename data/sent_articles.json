@@ -663,7 +663,17 @@
       "url": "https://n.news.naver.com/article/030/0003493514?type=journalists",
       "published_at": "2026-12-05T09:52:14+09:00",
       "sent_at": "2026-12-05T10:06:06.686034+09:00"
+    },
+    {
+      "id": "6b85b1cf36b59387d5dfc506a45de88326662a40a40084afc297474046cdba0f",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "넥슨, '파레이돌리아'·'아주르 프로밀리아'로 AGF 서브컬처 팬덤 확장",
+      "url": "https://n.news.naver.com/article/030/0003493515?type=journalists",
+      "published_at": "2026-12-05T10:00:09+09:00",
+      "sent_at": "2026-12-05T10:16:19.078587+09:00"
     }
   ],
-  "last_run_at": "2026-12-05T01:11:09.742024+00:00"
+  "last_run_at": "2026-12-05T01:16:14.582862+00:00"
 }
