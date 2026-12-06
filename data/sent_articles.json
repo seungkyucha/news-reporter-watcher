@@ -663,7 +663,17 @@
       "url": "https://n.news.naver.com/article/030/0003493519?type=journalists",
       "published_at": "2026-12-05T10:40:15+09:00",
       "sent_at": "2026-12-05T10:57:02.968181+09:00"
+    },
+    {
+      "id": "ffddadfbe3909c810a28fa69f811242638a41f64b580ef58857b4721ff43745a",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "서브컬처 축제 'AGF 2026' 역대 최대 규모... 인파 관리·정체성 확보 숙제",
+      "url": "https://n.news.naver.com/article/030/0003493675?type=journalists",
+      "published_at": "2026-12-06T11:49:09+09:00",
+      "sent_at": "2026-12-06T12:05:27.819180+09:00"
     }
   ],
-  "last_run_at": "2026-12-06T03:00:18.759830+00:00"
+  "last_run_at": "2026-12-06T03:05:23.181427+00:00"
 }
