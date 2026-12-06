@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "e935ffe00e242f77f527c8148fedda4f9711d2967b1b0644c47da91e3ed2b6c7",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "[인사]연합뉴스TV",
-      "url": "https://n.news.naver.com/article/030/0003491003?type=journalists",
-      "published_at": "2026-11-29T23:59:59+09:00",
-      "sent_at": "2026-11-29T14:15:41.155211+09:00"
-    },
-    {
       "id": "a31dc03c3a494c948e7523ca392872810bffa28b98e5ebe9980bc662d721dc00",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -675,5 +665,5 @@
       "sent_at": "2026-12-06T12:05:27.819180+09:00"
     }
   ],
-  "last_run_at": "2026-12-06T05:12:25.256329+00:00"
+  "last_run_at": "2026-12-06T05:17:30.284109+00:00"
 }
