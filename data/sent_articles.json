@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "d4b61bbdda613a810b52b201605017893aae00f1d336a1681f8962cca25347f4",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "서브컬처부터 MMORPG까지... 넥슨, 연말 신작 시장 '투트랙' 공략",
-      "url": "https://n.news.naver.com/article/030/0003490954?type=journalists",
-      "published_at": "2026-11-29T11:41:11+09:00",
-      "sent_at": "2026-11-29T11:53:26.241680+09:00"
-    },
-    {
       "id": "e935ffe00e242f77f527c8148fedda4f9711d2967b1b0644c47da91e3ed2b6c7",
       "reporter": "박정은",
       "press": "전자신문",
@@ -675,5 +665,5 @@
       "sent_at": "2026-12-05T10:57:02.968181+09:00"
     }
   ],
-  "last_run_at": "2026-12-06T02:50:09.565034+00:00"
+  "last_run_at": "2026-12-06T02:55:13.954535+00:00"
 }
