@@ -775,7 +775,17 @@
       "url": "https://n.news.naver.com/article/030/0003494096?type=journalists",
       "published_at": "2026-12-07T14:50:15+09:00",
       "sent_at": "2026-12-07T15:06:08.490263+09:00"
+    },
+    {
+      "id": "e417c3f2f48470d3526750cdd543add7bc7513beaa710b68558ff4dba5da2006",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "넥슨게임즈 김용하 \"디나미스원 때문에 블루아카이브 개발 차질\"",
+      "url": "https://n.news.naver.com/article/001/0016484786?type=journalists",
+      "published_at": "2026-12-07T23:59:59+09:00",
+      "sent_at": "2026-12-07T16:27:20.126520+09:00"
     }
   ],
-  "last_run_at": "2026-12-07T07:22:02.599515+00:00"
+  "last_run_at": "2026-12-07T07:27:06.420336+00:00"
 }
