@@ -715,7 +715,17 @@
       "url": "https://n.news.naver.com/article/001/0016484326?type=journalists",
       "published_at": "2026-12-07T14:15:34+09:00",
       "sent_at": "2026-12-07T14:35:27.871603+09:00"
+    },
+    {
+      "id": "6cf5600e4476a913c4abb079944457acd684b96db2a57ed6f72eddcfac4bd6b0",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "크래프톤, 세계 3대 AI 학회 '뉴립스 2026' 논문 9편 채택... 역대 최다",
+      "url": "https://n.news.naver.com/article/030/0003494077?type=journalists",
+      "published_at": "2026-12-07T14:33:08+09:00",
+      "sent_at": "2026-12-07T14:45:38.091330+09:00"
     }
   ],
-  "last_run_at": "2026-12-07T05:40:30.315155+00:00"
+  "last_run_at": "2026-12-07T05:45:34.373884+00:00"
 }
