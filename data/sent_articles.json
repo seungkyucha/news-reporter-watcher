@@ -685,7 +685,17 @@
       "url": "https://news.mtn.co.kr/article/2026120710502993427",
       "published_at": "Mon, 07 Dec 2026 12:32:00 +0900",
       "sent_at": "2026-12-07T12:33:45.876600+09:00"
+    },
+    {
+      "id": "605c262d3e56b8130df3c6b4163b27c11b9d7dfecc5d46e50faeb185559b4dd4",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "“가족이 먼저”... 中 BLG가 한국 돌아가는 '바이퍼'를 보내는 법",
+      "url": "https://n.news.naver.com/article/030/0003494012?type=journalists",
+      "published_at": "2026-12-07T13:36:19+09:00",
+      "sent_at": "2026-12-07T13:49:44.215737+09:00"
     }
   ],
-  "last_run_at": "2026-12-07T04:44:36.984302+00:00"
+  "last_run_at": "2026-12-07T04:49:40.929875+00:00"
 }
