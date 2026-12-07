@@ -673,7 +673,17 @@
       "url": "https://n.news.naver.com/article/030/0003493799?type=journalists",
       "published_at": "2026-12-07T08:32:15+09:00",
       "sent_at": "2026-12-07T08:44:40.933409+09:00"
+    },
+    {
+      "id": "e8bc6b7077d5cfa3649867ea4e9370083ff4e380d7a77f7ebf843578b63e742d",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "스마일게이트, 비버롹스서 인디게임 시상식·체험 부스 운영",
+      "url": "https://n.news.naver.com/article/001/0016483472?type=journalists",
+      "published_at": "2026-12-07T09:52:55+09:00",
+      "sent_at": "2026-12-07T10:06:00.663971+09:00"
     }
   ],
-  "last_run_at": "2026-12-07T01:00:50.763442+00:00"
+  "last_run_at": "2026-12-07T01:05:55.733106+00:00"
 }
