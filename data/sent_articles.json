@@ -765,7 +765,17 @@
       "url": "https://n.news.naver.com/article/030/0003494079?type=journalists",
       "published_at": "2026-12-07T14:38:13+09:00",
       "sent_at": "2026-12-07T14:55:57.032967+09:00"
+    },
+    {
+      "id": "745c59a04a26675cde6aaf24a321406d03692c4d7af555ca63311ef951bc7819",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "게임위, 해외 게임사 대상 첫 확률형 아이템 세미나... 이용자 권익 보호 강화",
+      "url": "https://n.news.naver.com/article/030/0003494096?type=journalists",
+      "published_at": "2026-12-07T14:50:15+09:00",
+      "sent_at": "2026-12-07T15:06:08.490263+09:00"
     }
   ],
-  "last_run_at": "2026-12-07T06:01:00.144351+00:00"
+  "last_run_at": "2026-12-07T06:06:03.953234+00:00"
 }
