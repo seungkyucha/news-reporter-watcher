@@ -725,7 +725,47 @@
       "url": "https://n.news.naver.com/article/030/0003494077?type=journalists",
       "published_at": "2026-12-07T14:33:08+09:00",
       "sent_at": "2026-12-07T14:45:38.091330+09:00"
+    },
+    {
+      "id": "e8242c535a876d5dbc8cc2bc557c7ae955b4e28bb8b61eb0b27afa0f2be46af6",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "포천고·은평메디텍고·한국게임과학고, 전국 중고교 e스포츠 제패",
+      "url": "https://n.news.naver.com/article/030/0003494084?type=journalists",
+      "published_at": "2026-12-07T14:42:09+09:00",
+      "sent_at": "2026-12-07T14:55:49.134544+09:00"
+    },
+    {
+      "id": "8d4435258979dc39e00e70662a9fc937b36741ef0215e9b4cfaa77e0941b7220",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "라인게임즈 '엠버 앤 블레이드', 에픽게임즈 스토어 글로벌 판매 1위",
+      "url": "https://n.news.naver.com/article/030/0003494083?type=journalists",
+      "published_at": "2026-12-07T14:41:09+09:00",
+      "sent_at": "2026-12-07T14:55:51.711471+09:00"
+    },
+    {
+      "id": "e66fae23f1b140f881509a3d7e7cfca8d6bcaaad1ebebecf1deb3ae2648335f3",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "웹젠, 임직원 자녀 대상 코딩 교육 프로그램 성료",
+      "url": "https://n.news.naver.com/article/030/0003494081?type=journalists",
+      "published_at": "2026-12-07T14:40:12+09:00",
+      "sent_at": "2026-12-07T14:55:54.409957+09:00"
+    },
+    {
+      "id": "b145a8a1d22d338d21dc075bf826932979b0e2326b403264b0c9a91cff860781",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "유니티 “AI 활용 개발 생산성 향상…엔진 연계 시 효과 커”",
+      "url": "https://n.news.naver.com/article/030/0003494079?type=journalists",
+      "published_at": "2026-12-07T14:38:13+09:00",
+      "sent_at": "2026-12-07T14:55:57.032967+09:00"
     }
   ],
-  "last_run_at": "2026-12-07T05:50:41.499573+00:00"
+  "last_run_at": "2026-12-07T05:55:45.255294+00:00"
 }
