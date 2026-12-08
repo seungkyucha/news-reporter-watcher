@@ -697,7 +697,17 @@
       "url": "https://n.news.naver.com/article/001/0016486501?type=journalists",
       "published_at": "2026-12-08T13:41:56+09:00",
       "sent_at": "2026-12-08T14:02:35.218398+09:00"
+    },
+    {
+      "id": "381a978ffd69967cab00b63484a2ab40ae811ab52a4785e96dbb2bd1b8afbd8d",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "[코리아 인디게임 쇼케이스]교토·부산·쾰른서 이용자 만난 K인디게임, 스팀 '찜' 4만5400건 증가",
+      "url": "https://n.news.naver.com/article/030/0003494567?type=journalists",
+      "published_at": "2026-12-08T15:14:12+09:00",
+      "sent_at": "2026-12-08T15:23:49.575470+09:00"
     }
   ],
-  "last_run_at": "2026-12-08T06:18:40.788736+00:00"
+  "last_run_at": "2026-12-08T06:23:45.163652+00:00"
 }
