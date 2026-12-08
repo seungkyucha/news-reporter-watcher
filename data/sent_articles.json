@@ -1,96 +1,6 @@
 {
   "sent": [
     {
-      "id": "8ac76f8ffc667514afc4a27712ac559279afff40d656febaef0491f770833b07",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "스토익엔터, 4인 협동 좀비 슈터 '더 라스트 스쿼드' 스팀 얼리 액세스 출시",
-      "url": "https://n.news.naver.com/article/030/0003491797?type=journalists",
-      "published_at": "2026-12-01T12:05:09+09:00",
-      "sent_at": "2026-12-01T12:13:32.407337+09:00"
-    },
-    {
-      "id": "7c5e7bc40af9df53f8ac71fbd532bc6fa63c4f28c604932949349c78e0656fee",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "넷이즈 '연운', 최대 규모 확장팩 '강남' 25일 출시",
-      "url": "https://n.news.naver.com/article/030/0003491795?type=journalists",
-      "published_at": "2026-12-01T12:03:10+09:00",
-      "sent_at": "2026-12-01T12:13:35.305440+09:00"
-    },
-    {
-      "id": "23d3d8467ddc843836723a4df34c27bf40326f2e4a2b191a154c476f301091d4",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "게임이용자협회 “카제나, 이용자 소통 성과... 경쟁 콘텐츠 개선 필요”",
-      "url": "https://n.news.naver.com/article/030/0003491794?type=journalists",
-      "published_at": "2026-12-01T12:02:19+09:00",
-      "sent_at": "2026-12-01T12:13:37.910145+09:00"
-    },
-    {
-      "id": "b01a357221919841f9f18a0aa64e638f5a394d575c261cfd61b442145865a91b",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "조이시티 '프리스타일 풋볼 2', 손흥민 캐릭터 공개",
-      "url": "https://n.news.naver.com/article/030/0003491780?type=journalists",
-      "published_at": "2026-12-01T12:00:09+09:00",
-      "sent_at": "2026-12-01T12:13:40.476624+09:00"
-    },
-    {
-      "id": "bcf784794a8e258a8fbbbb77bc87feb6a67e3ca07f7d7553faeb0755e54fb5c0",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "원스토어, '스마트패스'로 혜택 개편... 월 구독형 게임패스 출시",
-      "url": "https://n.news.naver.com/article/030/0003491779?type=journalists",
-      "published_at": "2026-12-01T11:59:09+09:00",
-      "sent_at": "2026-12-01T12:13:43.224589+09:00"
-    },
-    {
-      "id": "4f37160977ee91ec9e7d6f3804f138b4137f0dd2dcf11b2a7bd6c8ab8506bef9",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "NHN '한게임 로얄홀덤', 빗썸과 총상금 18억원 규모 제7회 HPT 개최",
-      "url": "https://n.news.naver.com/article/030/0003491778?type=journalists",
-      "published_at": "2026-12-01T11:57:09+09:00",
-      "sent_at": "2026-12-01T12:13:45.922654+09:00"
-    },
-    {
-      "id": "22589aec3f4c9e0bb7ecb8ae0886efaca0e6b540a9b0c8f4601fb30fb406f5a4",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "네오위즈 '브라운더스트2', 3.5주년 기념 겨울 콘텐츠 공개",
-      "url": "https://n.news.naver.com/article/030/0003491777?type=journalists",
-      "published_at": "2026-12-01T11:56:19+09:00",
-      "sent_at": "2026-12-01T12:13:48.305726+09:00"
-    },
-    {
-      "id": "dea8e849a5a30b72442bccf664f2c9ee131d5d042265e97a5a369f843a6dd84b",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "손흥민, '프리스타일 풋볼 2'에 등장…3일 정식 출시",
-      "url": "https://n.news.naver.com/article/001/0016473675?type=journalists",
-      "published_at": "2026-12-01T11:56:51+09:00",
-      "sent_at": "2026-12-01T12:13:51.108648+09:00"
-    },
-    {
-      "id": "2a90cf96cc436f12f683b6346886559c24eb6c74d3f015f102cae47c7fdb9580",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "넥슨 김창섭 디렉터, '메이플스토리' IP 총괄본부장 선임",
-      "url": "https://n.news.naver.com/article/001/0016473673?type=journalists",
-      "published_at": "2026-12-01T11:55:30+09:00",
-      "sent_at": "2026-12-01T12:13:53.977261+09:00"
-    },
-    {
       "id": "d19ae907dca0d2ff5e0afdaf226d9b88fb2631633f467a834cb0797c9e8247ad",
       "reporter": "박정은",
       "press": "전자신문",
@@ -799,5 +709,5 @@
       "sent_at": "2026-12-08T12:10:35.061361+09:00"
     }
   ],
-  "last_run_at": "2026-12-08T03:10:31.164093+00:00"
+  "last_run_at": "2026-12-08T03:15:38.732608+00:00"
 }
