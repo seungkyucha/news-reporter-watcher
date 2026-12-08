@@ -717,7 +717,27 @@
       "url": "https://n.news.naver.com/article/030/0003494566?type=journalists",
       "published_at": "2026-12-08T15:12:22+09:00",
       "sent_at": "2026-12-08T15:34:01.475482+09:00"
+    },
+    {
+      "id": "d4af92445f42e0217aca7a4244e1f4e6cfb61f87a8209bc36c5f7be6d11b2ca4",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "넷이즈 '연운', TGA 2026 최고의 모바일 게임 후보... 글로벌 이용자 1억명 돌파",
+      "url": "https://n.news.naver.com/article/030/0003494585?type=journalists",
+      "published_at": "2026-12-08T15:57:12+09:00",
+      "sent_at": "2026-12-08T16:14:42.663560+09:00"
+    },
+    {
+      "id": "b1fe0fabf9a825bc1bfe8db1b830e9e70b73ccb026e293240fb1721b1f86cf6c",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "게임산업협회·규제합리화위원회, 게임산업 규제 개선 추진... 등급분류·AI 표시제 등 논의",
+      "url": "https://n.news.naver.com/article/030/0003494582?type=journalists",
+      "published_at": "2026-12-08T15:56:18+09:00",
+      "sent_at": "2026-12-08T16:14:45.546982+09:00"
     }
   ],
-  "last_run_at": "2026-12-08T07:09:31.920815+00:00"
+  "last_run_at": "2026-12-08T07:14:36.711851+00:00"
 }
