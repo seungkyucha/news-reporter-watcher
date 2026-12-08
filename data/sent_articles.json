@@ -795,7 +795,37 @@
       "url": "https://n.news.naver.com/article/030/0003494361?type=journalists",
       "published_at": "2026-12-08T10:12:13+09:00",
       "sent_at": "2026-12-08T10:23:45.068855+09:00"
+    },
+    {
+      "id": "26db1c488755b1dba4a52d5f14e51139dccd0bf6d4ebe3fa4e45fccdb7714148",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "카카오게임즈 '패스 오브 엑자일 2', 12일 무료 전환... 헤비메탈 '공짜송' 공개",
+      "url": "https://n.news.naver.com/article/030/0003494371?type=journalists",
+      "published_at": "2026-12-08T10:20:16+09:00",
+      "sent_at": "2026-12-08T10:33:57.462698+09:00"
+    },
+    {
+      "id": "432ae23be3e0cda81d6e7bcb1039a816e71f66d12e40ce1762f8b370842ca183",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "“게임은 아이의 세상으로 들어가는 통로”... 보호자 게임리터러시 교육 홍보영상 공개",
+      "url": "https://n.news.naver.com/article/030/0003494370?type=journalists",
+      "published_at": "2026-12-08T10:19:09+09:00",
+      "sent_at": "2026-12-08T10:34:00.491888+09:00"
+    },
+    {
+      "id": "5626acbb21e4e425d87443c6bcde1cda10b756c8d6e5773bc8fea117021387a7",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "블리자드, 2028년 11월 '블리즈컨'…내년 상반기엔 쇼케이스",
+      "url": "https://n.news.naver.com/article/001/0016485823?type=journalists",
+      "published_at": "2026-12-08T10:21:18+09:00",
+      "sent_at": "2026-12-08T10:34:03.496357+09:00"
     }
   ],
-  "last_run_at": "2026-12-08T01:28:47.984740+00:00"
+  "last_run_at": "2026-12-08T01:33:52.325076+00:00"
 }
