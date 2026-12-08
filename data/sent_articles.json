@@ -707,7 +707,17 @@
       "url": "https://n.news.naver.com/article/030/0003494567?type=journalists",
       "published_at": "2026-12-08T15:14:12+09:00",
       "sent_at": "2026-12-08T15:23:49.575470+09:00"
+    },
+    {
+      "id": "fef4df4ade1b0f6b76068ac8a36063f49cc793b10268035c31179dc75a9126fc",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "[코리아 인디게임 쇼케이스]K인디게임, 기획 발굴부터 판로 개척까지... 콘진원 지원 확대",
+      "url": "https://n.news.naver.com/article/030/0003494566?type=journalists",
+      "published_at": "2026-12-08T15:12:22+09:00",
+      "sent_at": "2026-12-08T15:34:01.475482+09:00"
     }
   ],
-  "last_run_at": "2026-12-08T06:28:52.821047+00:00"
+  "last_run_at": "2026-12-08T06:33:57.124407+00:00"
 }
