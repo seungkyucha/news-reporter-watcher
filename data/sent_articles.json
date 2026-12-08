@@ -747,7 +747,17 @@
       "url": "https://n.news.naver.com/article/030/0003494615?type=journalists",
       "published_at": "2026-12-08T16:20:16+09:00",
       "sent_at": "2026-12-08T16:35:10.567140+09:00"
+    },
+    {
+      "id": "c6008384ac593dfc204aaad75d7d046b2a0172fb51517288c8825d910fbc9a37",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "펄어비스 '붉은사막', 글로벌 누적 판매량 700만장 돌파",
+      "url": "https://n.news.naver.com/article/030/0003494660?type=journalists",
+      "published_at": "2026-12-08T17:16:11+09:00",
+      "sent_at": "2026-12-08T17:36:06.796812+09:00"
     }
   ],
-  "last_run_at": "2026-12-08T08:30:57.753663+00:00"
+  "last_run_at": "2026-12-08T08:36:02.411954+00:00"
 }
