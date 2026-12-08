@@ -775,7 +775,27 @@
       "url": "https://n.news.naver.com/article/001/0016484786?type=journalists",
       "published_at": "2026-12-07T23:59:59+09:00",
       "sent_at": "2026-12-07T16:27:20.126520+09:00"
+    },
+    {
+      "id": "5c12d324e5cdc487d66ba64504a20940d2cb2fdd56b08fda86f977c234df87e4",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "블리자드, 차기 블리즈컨 2028년 11월 개최... 내년 상반기 쇼케이스",
+      "url": "https://n.news.naver.com/article/030/0003494366?type=journalists",
+      "published_at": "2026-12-08T10:14:17+09:00",
+      "sent_at": "2026-12-08T10:23:42.182052+09:00"
+    },
+    {
+      "id": "a5810149a9ffa9b1a2ccbc161133bfd5bbecc0a08764656bb783cb8c337a261a",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "베이글코드, 채용 연계형 AI 게임잼 개최... 대학생 인재 발굴",
+      "url": "https://n.news.naver.com/article/030/0003494361?type=journalists",
+      "published_at": "2026-12-08T10:12:13+09:00",
+      "sent_at": "2026-12-08T10:23:45.068855+09:00"
     }
   ],
-  "last_run_at": "2026-12-08T01:18:32.708528+00:00"
+  "last_run_at": "2026-12-08T01:23:37.095782+00:00"
 }
