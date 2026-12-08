@@ -785,7 +785,19 @@
       "url": "https://n.news.naver.com/article/001/0016486124?type=journalists",
       "published_at": "2026-12-08T11:28:29+09:00",
       "sent_at": "2026-12-08T11:45:11.032281+09:00"
+    },
+    {
+      "id": "c33e18db5a26a1c876f351070b095ed369710526d5497e3f0673de33db4c9815",
+      "reporter": "서정근",
+      "press": "MTN",
+      "extra_channels": [
+        "seo"
+      ],
+      "title": "[단독]웹젠 '메틴2' IP 신작 개발...메틴2M·메틴3 나올까",
+      "url": "https://news.mtn.co.kr/article/2026120811551248764",
+      "published_at": "Tue, 08 Dec 2026 12:10:00 +0900",
+      "sent_at": "2026-12-08T12:10:35.061361+09:00"
     }
   ],
-  "last_run_at": "2026-12-08T03:05:26.810668+00:00"
+  "last_run_at": "2026-12-08T03:10:31.164093+00:00"
 }
