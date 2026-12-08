@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "id": "d19ae907dca0d2ff5e0afdaf226d9b88fb2631633f467a834cb0797c9e8247ad",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "크래프톤, 배틀그라운드 최상위 국제 e스포츠 대회 'PGC 2026' 개최",
-      "url": "https://n.news.naver.com/article/030/0003491799?type=journalists",
-      "published_at": "2026-12-01T12:11:09+09:00",
-      "sent_at": "2026-12-01T12:24:05.179026+09:00"
-    },
-    {
-      "id": "1bb261dea4c6d3032c8c9d3cf28cbea6b00365fa43ca93738a764c6f17e6f1b1",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "카카오게임즈, 신작 MMORPG '오딘Q: 발키리스콜' 티저 공개",
-      "url": "https://n.news.naver.com/article/030/0003491798?type=journalists",
-      "published_at": "2026-12-01T12:06:14+09:00",
-      "sent_at": "2026-12-01T12:24:07.691451+09:00"
-    },
-    {
       "id": "36406da7baea2113fc739a4805171269330548f31ad875a95307ae59917b06e8",
       "reporter": "박정은",
       "press": "전자신문",
@@ -709,5 +689,5 @@
       "sent_at": "2026-12-08T12:10:35.061361+09:00"
     }
   ],
-  "last_run_at": "2026-12-08T03:20:43.093616+00:00"
+  "last_run_at": "2026-12-08T03:25:47.705032+00:00"
 }
