@@ -747,7 +747,17 @@
       "url": "https://n.news.naver.com/article/030/0003494608?type=journalists",
       "published_at": "2026-12-08T16:06:18+09:00",
       "sent_at": "2026-12-08T16:24:58.043739+09:00"
+    },
+    {
+      "id": "856e63cdef3bc0c39f67c9f3a7e898c4d5a9f874f586f5fbc6c10ff3a65d4fbd",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "'G식백과' 김성회가 소개한 신작 20편... 판교서 만난 K인디게임판 '오프닝 나이트 라이브'",
+      "url": "https://n.news.naver.com/article/030/0003494615?type=journalists",
+      "published_at": "2026-12-08T16:20:16+09:00",
+      "sent_at": "2026-12-08T16:35:10.567140+09:00"
     }
   ],
-  "last_run_at": "2026-12-08T07:30:01.695049+00:00"
+  "last_run_at": "2026-12-08T07:35:06.343397+00:00"
 }
