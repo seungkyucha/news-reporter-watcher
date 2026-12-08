@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "id": "23868452b0dded47f06ea8b63d334e84c01fa21b849c4f534428907fc44d5ffa",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "넥슨 '블루 아카이브', 맘스터치와 크리스마스 컬래버",
-      "url": "https://n.news.naver.com/article/030/0003491775?type=journalists",
-      "published_at": "2026-12-01T23:59:59+09:00",
-      "sent_at": "2026-12-01T12:03:18.369303+09:00"
-    },
-    {
-      "id": "94ccf55567ef314994e42dfc8e126216f7fb1748dcc4998df519ef1705bad772",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "넷마블, 카카오그룹과 원화 스테이블코인 게임 결제 생태계 구축",
-      "url": "https://n.news.naver.com/article/030/0003491770?type=journalists",
-      "published_at": "2026-12-01T11:50:15+09:00",
-      "sent_at": "2026-12-01T12:03:21.122952+09:00"
-    },
-    {
       "id": "8ac76f8ffc667514afc4a27712ac559279afff40d656febaef0491f770833b07",
       "reporter": "박정은",
       "press": "전자신문",
@@ -807,5 +787,5 @@
       "sent_at": "2026-12-08T11:45:11.032281+09:00"
     }
   ],
-  "last_run_at": "2026-12-08T03:00:22.437624+00:00"
+  "last_run_at": "2026-12-08T03:05:26.810668+00:00"
 }
