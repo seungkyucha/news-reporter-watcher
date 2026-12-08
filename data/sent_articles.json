@@ -687,7 +687,17 @@
       "url": "https://news.mtn.co.kr/article/2026120811551248764",
       "published_at": "Tue, 08 Dec 2026 12:10:00 +0900",
       "sent_at": "2026-12-08T12:10:35.061361+09:00"
+    },
+    {
+      "id": "892fc0df7b1ec06001582fb3f9dedfa29e20fb89a5737bdbe64b00d61de43ec4",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "[속보] NHN페이코 해킹으로 개인정보 570만건 유출…\"결제정보 미포함\"",
+      "url": "https://n.news.naver.com/article/001/0016486501?type=journalists",
+      "published_at": "2026-12-08T13:41:56+09:00",
+      "sent_at": "2026-12-08T14:02:35.218398+09:00"
     }
   ],
-  "last_run_at": "2026-12-08T04:57:25.409476+00:00"
+  "last_run_at": "2026-12-08T05:02:29.898044+00:00"
 }
