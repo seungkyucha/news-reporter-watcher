@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "c53ebaa53b8a667d7008810cc49288380b8af3bf7ec645cdceacc27ea7ee4062",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "드림에이지 '아키텍트', 성장 가속 서버 '하이퍼 부스트' 캐릭터 사전 생성",
-      "url": "https://n.news.naver.com/article/030/0003492331?type=journalists",
-      "published_at": "2026-12-02T12:26:17+09:00",
-      "sent_at": "2026-12-02T12:42:32.402382+09:00"
-    },
-    {
       "id": "fb18f56f1495993f9291962955df7e0783ff5d24541465bb0ec1ffd914a3fbab",
       "reporter": "박정은",
       "press": "전자신문",
@@ -679,5 +669,5 @@
       "sent_at": "2026-12-09T11:17:18.159954+09:00"
     }
   ],
-  "last_run_at": "2026-12-09T03:38:31.377408+00:00"
+  "last_run_at": "2026-12-09T03:43:35.565353+00:00"
 }
