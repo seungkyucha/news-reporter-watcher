@@ -687,7 +687,17 @@
       "url": "https://n.news.naver.com/article/030/0003494914?type=journalists",
       "published_at": "2026-12-09T13:33:09+09:00",
       "sent_at": "2026-12-09T13:44:37.623618+09:00"
+    },
+    {
+      "id": "abda4a9f846a57b0c6ba5f64b533df254e90aef4a1e87ccbe82403a55e42ac97",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "정무식 가천대 교수, 대한민국 콘텐츠대상 문체부 장관 표창",
+      "url": "https://n.news.naver.com/article/030/0003495027?type=journalists",
+      "published_at": "2026-12-09T14:55:10+09:00",
+      "sent_at": "2026-12-09T15:05:57.644740+09:00"
     }
   ],
-  "last_run_at": "2026-12-09T06:00:47.271250+00:00"
+  "last_run_at": "2026-12-09T06:05:51.763062+00:00"
 }
