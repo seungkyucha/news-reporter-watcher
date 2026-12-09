@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "79d41d6ff99336e945f8e949f7782597be4b973d266ff33a33033488865b044f",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "KeSPA, 'e스포츠 명예의 전당' 팬 투표 진행",
-      "url": "https://n.news.naver.com/article/001/0016476682?type=journalists",
-      "published_at": "2026-12-02T15:07:45+09:00",
-      "sent_at": "2026-12-02T15:25:22.802418+09:00"
-    },
-    {
       "id": "8b90be7cb76b89eb706cdb8dfcc470fadd3a1160d24a7a187e66c03602e17b5f",
       "reporter": "박정은",
       "press": "전자신문",
@@ -707,7 +697,17 @@
       "url": "https://n.news.naver.com/article/001/0016489347?type=journalists",
       "published_at": "2026-12-09T23:59:59+09:00",
       "sent_at": "2026-12-09T15:17:03.127771+09:00"
+    },
+    {
+      "id": "a804b4ef484a5c8043fa7dc30379a88baeea6d597cd26e9a871cdbe960a4e273",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "K콘텐츠 세계 확산 주역 23명 정부포상... '꽃할배' 수출 황진우 보관문화훈장",
+      "url": "https://n.news.naver.com/article/030/0003495049?type=journalists",
+      "published_at": "2026-12-09T15:15:10+09:00",
+      "sent_at": "2026-12-09T15:27:15.197255+09:00"
     }
   ],
-  "last_run_at": "2026-12-09T06:22:05.613616+00:00"
+  "last_run_at": "2026-12-09T06:27:10.123237+00:00"
 }
