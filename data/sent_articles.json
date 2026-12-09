@@ -667,7 +667,27 @@
       "url": "https://n.news.naver.com/article/030/0003494868?type=journalists",
       "published_at": "2026-12-09T11:04:19+09:00",
       "sent_at": "2026-12-09T11:17:18.159954+09:00"
+    },
+    {
+      "id": "805272726498af62e57493be747e83619f579346174195b63b4075e67ccb825b",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "삼성 스마트 TV로 콘솔 없이 'GTA6' 즐긴다... 엑스박스 클라우드 게이밍 지원",
+      "url": "https://n.news.naver.com/article/030/0003494915?type=journalists",
+      "published_at": "2026-12-09T13:35:09+09:00",
+      "sent_at": "2026-12-09T13:44:34.834106+09:00"
+    },
+    {
+      "id": "ebf8042d6e8b1cae860407e968b14b1ca0376559a0e337bb7ae3c70859aa709f",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "블리자드, 배틀넷 출시 30주년... 게임 플레이 기록 공개·기념 상품 출시",
+      "url": "https://n.news.naver.com/article/030/0003494914?type=journalists",
+      "published_at": "2026-12-09T13:33:09+09:00",
+      "sent_at": "2026-12-09T13:44:37.623618+09:00"
     }
   ],
-  "last_run_at": "2026-12-09T04:39:24.249267+00:00"
+  "last_run_at": "2026-12-09T04:44:28.802151+00:00"
 }
