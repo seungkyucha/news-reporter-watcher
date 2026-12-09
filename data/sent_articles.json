@@ -717,7 +717,17 @@
       "url": "https://n.news.naver.com/article/030/0003495076?type=journalists",
       "published_at": "2026-12-09T16:01:14+09:00",
       "sent_at": "2026-12-09T16:13:00.751724+09:00"
+    },
+    {
+      "id": "26145f10e5d5c25423ee21640f80e908c06e84784e80b7ea6742e969e1714c15",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "넥슨, 신임 대표이사에 강대현 넥슨코리아 대표 내정... AI·글로벌 성장 이끈다",
+      "url": "https://n.news.naver.com/article/030/0003495103?type=journalists",
+      "published_at": "2026-12-09T16:37:10+09:00",
+      "sent_at": "2026-12-09T16:53:42.130857+09:00"
     }
   ],
-  "last_run_at": "2026-12-09T07:48:32.668268+00:00"
+  "last_run_at": "2026-12-09T07:53:37.092098+00:00"
 }
