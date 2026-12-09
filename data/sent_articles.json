@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "6cebf7d786bff33188f6db8d589d86f865f5e532ab11b3b5d6e0c627244bee42",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "게임 제작비 세액공제 국회 본회의 통과... K게임 투자 확대 마중물",
-      "url": "https://n.news.naver.com/article/030/0003492640?type=journalists",
-      "published_at": "2026-12-02T23:14:19+09:00",
-      "sent_at": "2026-12-02T23:23:14.541055+09:00"
-    },
-    {
       "id": "c13d9e4a58ba9cfc5ea4cc4845ada595794769158f715ccf3e96a96ab9e6e7b6",
       "reporter": "박정은",
       "press": "전자신문",
@@ -699,5 +689,5 @@
       "sent_at": "2026-12-09T16:53:42.130857+09:00"
     }
   ],
-  "last_run_at": "2026-12-09T14:19:40.718711+00:00"
+  "last_run_at": "2026-12-09T14:24:44.960316+00:00"
 }
