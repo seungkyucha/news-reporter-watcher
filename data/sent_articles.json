@@ -747,7 +747,17 @@
       "url": "https://n.news.naver.com/article/030/0003494660?type=journalists",
       "published_at": "2026-12-08T17:16:11+09:00",
       "sent_at": "2026-12-08T17:36:06.796812+09:00"
+    },
+    {
+      "id": "f3811a03e3c813923062da9c826eee938bb288b19c2fd56c2be48c6283af64ce",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "게임업계 종사자 10명 중 9명 AI 활용... 크런치모드 경험은 늘어",
+      "url": "https://n.news.naver.com/article/030/0003494868?type=journalists",
+      "published_at": "2026-12-09T11:04:19+09:00",
+      "sent_at": "2026-12-09T11:17:18.159954+09:00"
     }
   ],
-  "last_run_at": "2026-12-09T02:12:08.239226+00:00"
+  "last_run_at": "2026-12-09T02:17:13.061819+00:00"
 }
