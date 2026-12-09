@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "b861b7f968c928f17f65adef33ea195231908b24c5b911430371cf02dc5d9239",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "타임게이트, AI로 소비자 분쟁조정 지원... 공공 AX 확대",
-      "url": "https://n.news.naver.com/article/030/0003492615?type=journalists",
-      "published_at": "2026-12-02T23:59:59+09:00",
-      "sent_at": "2026-12-02T17:52:55.309829+09:00"
-    },
-    {
       "id": "6cebf7d786bff33188f6db8d589d86f865f5e532ab11b3b5d6e0c627244bee42",
       "reporter": "박정은",
       "press": "전자신문",
@@ -709,5 +699,5 @@
       "sent_at": "2026-12-09T16:53:42.130857+09:00"
     }
   ],
-  "last_run_at": "2026-12-09T08:49:30.491634+00:00"
+  "last_run_at": "2026-12-09T08:54:34.897679+00:00"
 }
