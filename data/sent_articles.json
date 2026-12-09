@@ -707,7 +707,17 @@
       "url": "https://n.news.naver.com/article/030/0003495049?type=journalists",
       "published_at": "2026-12-09T15:15:10+09:00",
       "sent_at": "2026-12-09T15:27:15.197255+09:00"
+    },
+    {
+      "id": "d24389258a84bf65c04cdc33a75f72209cb83332cc2a540ac92520f7d2be629f",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "[人사이트] 이기문 모노플로우 대표 “AI 비용 장벽 낮춰 기업 전사 도입 이끌 것”",
+      "url": "https://n.news.naver.com/article/030/0003495076?type=journalists",
+      "published_at": "2026-12-09T16:01:14+09:00",
+      "sent_at": "2026-12-09T16:13:00.751724+09:00"
     }
   ],
-  "last_run_at": "2026-12-09T07:07:50.750801+00:00"
+  "last_run_at": "2026-12-09T07:12:55.748435+00:00"
 }
