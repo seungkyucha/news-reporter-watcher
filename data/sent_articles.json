@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "6883d5ac5b7a970a17a4f2671fbf954159dc318bbf6f01eef4e5940d3aa3700b",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "넷마블 '몬길: STAR DIVE', 신규 5성 캐릭터 '루' 업데이트",
-      "url": "https://n.news.naver.com/article/030/0003492330?type=journalists",
-      "published_at": "2026-12-02T12:19:14+09:00",
-      "sent_at": "2026-12-02T12:37:25.557100+09:00"
-    },
-    {
       "id": "c53ebaa53b8a667d7008810cc49288380b8af3bf7ec645cdceacc27ea7ee4062",
       "reporter": "박정은",
       "press": "전자신문",
@@ -689,5 +679,5 @@
       "sent_at": "2026-12-09T11:17:18.159954+09:00"
     }
   ],
-  "last_run_at": "2026-12-09T03:33:26.714396+00:00"
+  "last_run_at": "2026-12-09T03:38:31.377408+00:00"
 }
