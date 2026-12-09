@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "id": "8b90be7cb76b89eb706cdb8dfcc470fadd3a1160d24a7a187e66c03602e17b5f",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "스마일게이트 '로스트아크', 19일 윈터 쇼케이스 개최…'신들의 전쟁' 공개",
-      "url": "https://n.news.naver.com/article/030/0003492584?type=journalists",
-      "published_at": "2026-12-02T16:54:18+09:00",
-      "sent_at": "2026-12-02T17:06:57.717653+09:00"
-    },
-    {
-      "id": "ec343b7774b368454952f3c0bf5ece5e1615860f9b30cad552e53df6b7b97545",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "스마일게이트, 킨텍스서 '로스트아크' 겨울 쇼케이스",
-      "url": "https://n.news.naver.com/article/001/0016477114?type=journalists",
-      "published_at": "2026-12-02T16:45:21+09:00",
-      "sent_at": "2026-12-02T17:07:01.146018+09:00"
-    },
-    {
       "id": "b861b7f968c928f17f65adef33ea195231908b24c5b911430371cf02dc5d9239",
       "reporter": "박정은",
       "press": "전자신문",
@@ -729,5 +709,5 @@
       "sent_at": "2026-12-09T16:53:42.130857+09:00"
     }
   ],
-  "last_run_at": "2026-12-09T08:03:49.319674+00:00"
+  "last_run_at": "2026-12-09T08:08:54.182332+00:00"
 }
