@@ -1,46 +1,6 @@
 {
   "sent": [
     {
-      "id": "762e57db7c237c2243523e751afd65508bfc59448287b70ba966a08b105f92f6",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "에어캡, AGF 2026서 PC 신작 '아가타: 연옥' 첫 공개",
-      "url": "https://n.news.naver.com/article/030/0003492989?type=journalists",
-      "published_at": "2026-12-03T15:13:12+09:00",
-      "sent_at": "2026-12-03T15:26:21.989015+09:00"
-    },
-    {
-      "id": "c9286f7058c78a7784f9041fc0c2651e14a90e19c949c3cff5daa2aef1c22cdd",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "넥슨 '낙원: LAST PARADISE', TGA 2026서 신규 트레일러·테스트 일정 공개",
-      "url": "https://n.news.naver.com/article/030/0003492986?type=journalists",
-      "published_at": "2026-12-03T15:11:12+09:00",
-      "sent_at": "2026-12-03T15:26:24.869048+09:00"
-    },
-    {
-      "id": "051ed99ff0824b18851951c7e28bd7f33a5c93e395f330d43433ba5fdefbebcc",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "크래프톤 네온 자이언트, '디 어센트' 닌텐도 스위치2 출시",
-      "url": "https://n.news.naver.com/article/030/0003492985?type=journalists",
-      "published_at": "2026-12-03T15:10:17+09:00",
-      "sent_at": "2026-12-03T15:26:27.344096+09:00"
-    },
-    {
-      "id": "4f218eddfea3de7e73a91211c4735e47d2f373f5e8ff5e0feabfb920e5e6b60c",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "아이엠아이, 7년 연속 '지역사회공헌 인정기업' 선정",
-      "url": "https://n.news.naver.com/article/030/0003492978?type=journalists",
-      "published_at": "2026-12-03T15:07:14+09:00",
-      "sent_at": "2026-12-03T15:26:30.060222+09:00"
-    },
-    {
       "id": "2c06fa0c990f5b19206a2759ccf3c19700249ad28610dd1d29450233c148951c",
       "reporter": "박정은",
       "press": "전자신문",
@@ -647,5 +607,5 @@
       "sent_at": "2026-12-10T15:15:00.160456+09:00"
     }
   ],
-  "last_run_at": "2026-12-10T06:25:07.832482+00:00"
+  "last_run_at": "2026-12-10T06:30:12.045179+00:00"
 }
