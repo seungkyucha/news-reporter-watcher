@@ -575,7 +575,17 @@
       "url": "https://n.news.naver.com/article/030/0003495621?type=journalists",
       "published_at": "2026-12-10T14:58:12+09:00",
       "sent_at": "2026-12-10T15:15:00.160456+09:00"
+    },
+    {
+      "id": "649ad3ac85a503e4ef31cc5400eb2c588c660c100e1ea71744eb5ac853f70e0a",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "슈퍼패스트, 성수동 사옥 IP 상설 전시 거점으로... 게임·미식 결합",
+      "url": "https://n.news.naver.com/article/030/0003495693?type=journalists",
+      "published_at": "2026-12-10T16:24:13+09:00",
+      "sent_at": "2026-12-10T16:36:34.028307+09:00"
     }
   ],
-  "last_run_at": "2026-12-10T07:31:24.965349+00:00"
+  "last_run_at": "2026-12-10T07:36:29.561429+00:00"
 }
