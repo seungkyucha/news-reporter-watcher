@@ -585,7 +585,37 @@
       "url": "https://n.news.naver.com/article/030/0003495693?type=journalists",
       "published_at": "2026-12-10T16:24:13+09:00",
       "sent_at": "2026-12-10T16:36:34.028307+09:00"
+    },
+    {
+      "id": "83c87a04c29c0e516e403916feda412a132a50259ed0a760e34d3101fb113c5c",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "플레이스테이션 포털 한국어 전용 모델 출시... PS5 없이 클라우드 게임",
+      "url": "https://n.news.naver.com/article/030/0003495701?type=journalists",
+      "published_at": "2026-12-10T23:59:59+09:00",
+      "sent_at": "2026-12-10T16:46:56.443683+09:00"
+    },
+    {
+      "id": "318ec3438b8151e82b1c63ca6892af64d89c130ed25f7b4bf0baa7292aa82039",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "브이파이브 게임즈, 신작 '드로이얀M' 티저 영상 공개",
+      "url": "https://n.news.naver.com/article/030/0003495697?type=journalists",
+      "published_at": "2026-12-10T16:29:08+09:00",
+      "sent_at": "2026-12-10T16:46:59.857914+09:00"
+    },
+    {
+      "id": "f69546cc484bd1c9a06ee149e0f76b0634cbc0df1df94583d6e83d61fb1a0854",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "유니티, 게임 엔진 '유니티 6.7 LTS' 출시... 차세대 엔진 전환 준비",
+      "url": "https://n.news.naver.com/article/030/0003495694?type=journalists",
+      "published_at": "2026-12-10T16:26:15+09:00",
+      "sent_at": "2026-12-10T16:47:03.093343+09:00"
     }
   ],
-  "last_run_at": "2026-12-10T07:41:37.459915+00:00"
+  "last_run_at": "2026-12-10T07:46:42.585815+00:00"
 }
