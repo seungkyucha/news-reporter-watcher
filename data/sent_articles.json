@@ -595,7 +595,17 @@
       "url": "https://n.news.naver.com/article/030/0003495694?type=journalists",
       "published_at": "2026-12-10T16:26:15+09:00",
       "sent_at": "2026-12-10T16:47:03.093343+09:00"
+    },
+    {
+      "id": "4ad9adcd6282e835ab5e7132bb85f5550058b219f5c4020a64bf94e654685fff",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "'게임계 오스카상' 더게임어워드 오늘 시상식…GTA 6 GOTY 받나",
+      "url": "https://n.news.naver.com/article/001/0016493037?type=journalists",
+      "published_at": "2026-12-11T07:30:01+09:00",
+      "sent_at": "2026-12-11T07:46:37.694068+09:00"
     }
   ],
-  "last_run_at": "2026-12-10T22:41:28.211164+00:00"
+  "last_run_at": "2026-12-10T22:46:32.464490+00:00"
 }
