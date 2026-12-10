@@ -687,7 +687,27 @@
       "url": "https://n.news.naver.com/article/030/0003495103?type=journalists",
       "published_at": "2026-12-09T16:37:10+09:00",
       "sent_at": "2026-12-09T16:53:42.130857+09:00"
+    },
+    {
+      "id": "c6fa9843d9306ac5c4c2b67420d1aaabd75758044e6432d8a18cb2174da56bdb",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "SOOP, T1 첫 일본 팬미팅 단독 생중계",
+      "url": "https://n.news.naver.com/article/001/0016490497?type=journalists",
+      "published_at": "2026-12-10T23:59:59+09:00",
+      "sent_at": "2026-12-10T09:44:29.458870+09:00"
+    },
+    {
+      "id": "bdbc890bd630156d09ca4d8ff0dac91877bfbd3f5edd291daadb2375a06a5235",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "슈퍼패스트, 성수동 사옥서 '운빨존많겜' 등 IP 상설 전시",
+      "url": "https://n.news.naver.com/article/001/0016490494?type=journalists",
+      "published_at": "2026-12-10T23:59:59+09:00",
+      "sent_at": "2026-12-10T09:44:41.772678+09:00"
     }
   ],
-  "last_run_at": "2026-12-10T00:39:10.845052+00:00"
+  "last_run_at": "2026-12-10T00:44:14.651900+00:00"
 }
