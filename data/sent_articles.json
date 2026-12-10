@@ -1,46 +1,6 @@
 {
   "sent": [
     {
-      "id": "e96d2b8b8287ef46ac55c2d90967498eda19a764831b7fa3fc6d6d936833dbff",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "웹젠, 신작 전략 디펜스 게임 '게이트 오브 게이츠' 한·일 CBT 실시",
-      "url": "https://n.news.naver.com/article/030/0003492974?type=journalists",
-      "published_at": "2026-12-03T15:02:18+09:00",
-      "sent_at": "2026-12-03T15:16:00.579398+09:00"
-    },
-    {
-      "id": "37283cdfa831e2d9c5530e429a4251d1bfb08075ef46faceab07682ae246b028",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "엔씨 '리니지 클래식', 일본 시장 진출…5일 정식 출시",
-      "url": "https://n.news.naver.com/article/030/0003492970?type=journalists",
-      "published_at": "2026-12-03T15:01:23+09:00",
-      "sent_at": "2026-12-03T15:16:03.178643+09:00"
-    },
-    {
-      "id": "b33d06d9357c156330b6a5c6956b7ca0d43162a16a70c2ab9673de39829f39be",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "'승리의 여신: 니케', 크리스마스 맞이 대규모 업데이트",
-      "url": "https://n.news.naver.com/article/030/0003492964?type=journalists",
-      "published_at": "2026-12-03T15:00:13+09:00",
-      "sent_at": "2026-12-03T15:16:05.766781+09:00"
-    },
-    {
-      "id": "e08d71b2ac287aa761709af44245eb1323f0fd635914223a0dd72b7d2d9327f0",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "라인게임즈, PC 신작 '컴 투 마이 파티' 내년 1월 29일 글로벌 출시",
-      "url": "https://n.news.naver.com/article/030/0003492962?type=journalists",
-      "published_at": "2026-12-03T14:58:17+09:00",
-      "sent_at": "2026-12-03T15:16:08.450789+09:00"
-    },
-    {
       "id": "762e57db7c237c2243523e751afd65508bfc59448287b70ba966a08b105f92f6",
       "reporter": "박정은",
       "press": "전자신문",
@@ -687,5 +647,5 @@
       "sent_at": "2026-12-10T15:15:00.160456+09:00"
     }
   ],
-  "last_run_at": "2026-12-10T06:14:55.279612+00:00"
+  "last_run_at": "2026-12-10T06:20:03.381061+00:00"
 }
