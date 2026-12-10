@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "id": "ed00bb68d83b034d55258fc7a717bcdce47b53baab1291b35c44f3276ee87fc6",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "넥슨, 어린이재활병원 개원 10주년... '손자국메달' 캠페인",
-      "url": "https://n.news.naver.com/article/030/0003492996?type=journalists",
-      "published_at": "2026-12-03T23:59:59+09:00",
-      "sent_at": "2026-12-03T15:47:02.661289+09:00"
-    },
-    {
-      "id": "a1deb11329c0e01a619147cf6d026e03ead13cc49ffa4fa25aa109fa33ed3094",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "크래프톤 플라이웨이게임즈, '왈츠앤잼' PC·콘솔 글로벌 출시",
-      "url": "https://n.news.naver.com/article/030/0003492994?type=journalists",
-      "published_at": "2026-12-03T15:28:17+09:00",
-      "sent_at": "2026-12-03T15:47:05.422029+09:00"
-    },
-    {
       "id": "3ea36665294d2eae4ce411f36f15aa13a7f0c1ba504bb47fa5ca2099530b872d",
       "reporter": "박정은",
       "press": "전자신문",
@@ -597,5 +577,5 @@
       "sent_at": "2026-12-10T15:15:00.160456+09:00"
     }
   ],
-  "last_run_at": "2026-12-10T06:45:25.482914+00:00"
+  "last_run_at": "2026-12-10T06:50:31.838648+00:00"
 }
