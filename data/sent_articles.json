@@ -1,18 +1,6 @@
 {
   "sent": [
     {
-      "id": "878a28acab42af49804f38a4770051e2937077854c704dba051caab314db2ebf",
-      "reporter": "서정근",
-      "press": "MTN",
-      "extra_channels": [
-        "seo"
-      ],
-      "title": "[단독]엔씨 '프로젝트N' 개발 돌입...'리니지2 클래식' 나올까",
-      "url": "https://news.mtn.co.kr/article/2026120311362026658",
-      "published_at": "Thu, 03 Dec 2026 11:46:00 +0900",
-      "sent_at": "2026-12-03T11:47:33.423076+09:00"
-    },
-    {
       "id": "816562f365d21dedde08b0b7054d6bf0d817e18c9fe8cabbc8df0dffc0e387c1",
       "reporter": "박정은",
       "press": "전자신문",
@@ -719,5 +707,5 @@
       "sent_at": "2026-12-10T11:46:53.078206+09:00"
     }
   ],
-  "last_run_at": "2026-12-10T02:46:37.775059+00:00"
+  "last_run_at": "2026-12-10T02:51:55.454543+00:00"
 }
