@@ -675,7 +675,17 @@
       "url": "https://n.news.naver.com/article/001/0016491150?type=journalists",
       "published_at": "2026-12-10T23:59:59+09:00",
       "sent_at": "2026-12-10T11:46:53.078206+09:00"
+    },
+    {
+      "id": "c151f51b317834882e12322ada44cb7e13f48e3e97f173256bf4232d692e24f8",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "겨울방학 특수 잡아라... K게임, 연말 라이브 서비스 경쟁 점화",
+      "url": "https://n.news.naver.com/article/030/0003495621?type=journalists",
+      "published_at": "2026-12-10T14:58:12+09:00",
+      "sent_at": "2026-12-10T15:15:00.160456+09:00"
     }
   ],
-  "last_run_at": "2026-12-10T06:09:50.804265+00:00"
+  "last_run_at": "2026-12-10T06:14:55.279612+00:00"
 }
