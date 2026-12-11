@@ -605,7 +605,17 @@
       "url": "https://n.news.naver.com/article/001/0016493037?type=journalists",
       "published_at": "2026-12-11T07:30:01+09:00",
       "sent_at": "2026-12-11T07:46:37.694068+09:00"
+    },
+    {
+      "id": "bc5a560d1294ac0c4f9148a4a722d21c5cf73ece87e602753a57df9732a46660",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "원스토어, 중국 줘위안과 숏드라마 배급 계약 체결",
+      "url": "https://n.news.naver.com/article/001/0016493231?type=journalists",
+      "published_at": "2026-12-11T09:31:24+09:00",
+      "sent_at": "2026-12-11T09:43:25.423081+09:00"
     }
   ],
-  "last_run_at": "2026-12-11T00:38:15.277301+00:00"
+  "last_run_at": "2026-12-11T00:43:19.679290+00:00"
 }
