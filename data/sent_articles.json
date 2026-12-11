@@ -635,7 +635,17 @@
       "url": "https://n.news.naver.com/article/001/0016493739?type=journalists",
       "published_at": "2026-12-11T11:27:55+09:00",
       "sent_at": "2026-12-11T11:45:20.337305+09:00"
+    },
+    {
+      "id": "6e60edcaab213eda73d1d88188ae5e759db841e5d96f462ac85526665c8fb008",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "美 게임 시상식서 팔레스타인 옹호한 개발자들…\"MS 보이콧하자\"",
+      "url": "https://n.news.naver.com/article/001/0016493999?type=journalists",
+      "published_at": "2026-12-11T13:31:29+09:00",
+      "sent_at": "2026-12-11T13:42:24.106196+09:00"
     }
   ],
-  "last_run_at": "2026-12-11T04:37:14.414219+00:00"
+  "last_run_at": "2026-12-11T04:42:18.958933+00:00"
 }
