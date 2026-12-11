@@ -795,7 +795,17 @@
       "url": "https://n.news.naver.com/article/030/0003496091?type=journalists",
       "published_at": "2026-12-11T23:59:59+09:00",
       "sent_at": "2026-12-11T15:25:33.992898+09:00"
+    },
+    {
+      "id": "690576b23cbee503f74f36f396c48c7573c7ffb4525de831a4d200a48ba45eb9",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "국회서 열린 '긱스 2026' 성료... 청년 창작자 산업 진출 지원",
+      "url": "https://n.news.naver.com/article/030/0003496134?type=journalists",
+      "published_at": "2026-12-11T17:44:16+09:00",
+      "sent_at": "2026-12-11T17:53:00.251781+09:00"
     }
   ],
-  "last_run_at": "2026-12-11T08:47:49.699100+00:00"
+  "last_run_at": "2026-12-11T08:52:54.434239+00:00"
 }
