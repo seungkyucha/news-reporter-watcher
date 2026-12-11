@@ -785,7 +785,17 @@
       "url": "https://n.news.naver.com/article/030/0003496076?type=journalists",
       "published_at": "2026-12-11T14:51:11+09:00",
       "sent_at": "2026-12-11T15:05:02.338731+09:00"
+    },
+    {
+      "id": "2ddac753c87bfdad3c0b490af21de3972596efb5fa29cde280bff4949c5a3870",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "[TGA 2026]넷이즈 '연운', 최고의 모바일 게임 수상... 무협 오픈월드 경쟁력 입증",
+      "url": "https://n.news.naver.com/article/030/0003496091?type=journalists",
+      "published_at": "2026-12-11T23:59:59+09:00",
+      "sent_at": "2026-12-11T15:25:33.992898+09:00"
     }
   ],
-  "last_run_at": "2026-12-11T06:20:14.559552+00:00"
+  "last_run_at": "2026-12-11T06:25:19.077382+00:00"
 }
