@@ -645,7 +645,27 @@
       "url": "https://n.news.naver.com/article/001/0016493999?type=journalists",
       "published_at": "2026-12-11T13:31:29+09:00",
       "sent_at": "2026-12-11T13:42:24.106196+09:00"
+    },
+    {
+      "id": "22384f5707f3071450679a186c0cf9cc6c8c05f347b815146174a1dcdc04c7d1",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "넥슨 차기작 '낙원: 라스트 파라다이스' 3월 베타 테스트",
+      "url": "https://n.news.naver.com/article/001/0016494022?type=journalists",
+      "published_at": "2026-12-11T23:59:59+09:00",
+      "sent_at": "2026-12-11T13:52:45.216268+09:00"
+    },
+    {
+      "id": "bc218f2a69eb98bc5fedc26c43eb936b3e56877c0ff96440f82a487ff267bb2a",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "더게임어워드 선정 '올해의 게임'에 GTA 6…전체 8관왕",
+      "url": "https://n.news.naver.com/article/001/0016494021?type=journalists",
+      "published_at": "2026-12-11T13:35:34+09:00",
+      "sent_at": "2026-12-11T13:52:47.943642+09:00"
     }
   ],
-  "last_run_at": "2026-12-11T04:47:26.414388+00:00"
+  "last_run_at": "2026-12-11T04:52:31.005337+00:00"
 }
