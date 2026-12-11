@@ -675,7 +675,17 @@
       "url": "https://n.news.naver.com/article/001/0016494063?type=journalists",
       "published_at": "2026-12-11T13:50:12+09:00",
       "sent_at": "2026-12-11T14:02:59.721433+09:00"
+    },
+    {
+      "id": "2820105f5cddbc043e98fcdd697e87262a08f7aedaf425286831a3d28dcecd34",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "GTA 6 더게임어워드 8관왕…'위쳐 4' 등 대형 신작도 공개(종합)",
+      "url": "https://n.news.naver.com/article/001/0016494112?type=journalists",
+      "published_at": "2026-12-11T23:59:59+09:00",
+      "sent_at": "2026-12-11T14:23:30.541954+09:00"
     }
   ],
-  "last_run_at": "2026-12-11T05:18:11.208860+00:00"
+  "last_run_at": "2026-12-11T05:23:15.760489+00:00"
 }
