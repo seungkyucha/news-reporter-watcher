@@ -685,7 +685,67 @@
       "url": "https://n.news.naver.com/article/001/0016494112?type=journalists",
       "published_at": "2026-12-11T23:59:59+09:00",
       "sent_at": "2026-12-11T14:23:30.541954+09:00"
+    },
+    {
+      "id": "d65c5532e2994a7aca79338e012ffd6e250bda2ea9e9b99eea9b65975d1c25c3",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "[TGA 2026]키아누 리브스, '사이버펑크' 넷플릭스 신작서 조니 실버핸드로 복귀",
+      "url": "https://n.news.naver.com/article/030/0003496064?type=journalists",
+      "published_at": "2026-12-11T14:25:11+09:00",
+      "sent_at": "2026-12-11T14:33:41.800092+09:00"
+    },
+    {
+      "id": "e1e0b8d5573fd90f148f1c785113fb6c84b9e9f0c6c591561c02bcb91f05f038",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "카카오게임즈 '패스 오브 엑자일 2', 12일 정식 출시... 무료 플레이 전환",
+      "url": "https://n.news.naver.com/article/030/0003496061?type=journalists",
+      "published_at": "2026-12-11T14:22:16+09:00",
+      "sent_at": "2026-12-11T14:33:44.770349+09:00"
+    },
+    {
+      "id": "a2795ecfd9d20b2cf3c40457e31acbd8b20150dbb7314644c9c988eac6725bf4",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "[TGA 2026]엘리멘타 '실버 팰리스', 신규 예고편 공개... 글로벌 사전예약 3500만명 돌파",
+      "url": "https://n.news.naver.com/article/030/0003496059?type=journalists",
+      "published_at": "2026-12-11T14:20:17+09:00",
+      "sent_at": "2026-12-11T14:33:47.728999+09:00"
+    },
+    {
+      "id": "21dcd9e5c14b15d8af27ccb75c647cdb0b37735d68430d2eb0de92d9dd03d738",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "[TGA 2026]넥슨 '낙원: 라스트 파라다이스', 내년 3월 글로벌 베타 테스트",
+      "url": "https://n.news.naver.com/article/030/0003496058?type=journalists",
+      "published_at": "2026-12-11T14:19:11+09:00",
+      "sent_at": "2026-12-11T14:33:50.363763+09:00"
+    },
+    {
+      "id": "0ac53d1d472d9c34c148fa94d65e7002e6c5a69e32e235b9c1021ca615bbd242",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "[TGA 2026]엔씨 '신더시티', 신규 전투 영상 공개…내년 3월 글로벌 CBT",
+      "url": "https://n.news.naver.com/article/030/0003496056?type=journalists",
+      "published_at": "2026-12-11T14:17:11+09:00",
+      "sent_at": "2026-12-11T14:33:52.814986+09:00"
+    },
+    {
+      "id": "08991756e3868b99eb7351e4b5188d8d86908fcf30ad8b1108ec66b5a4ae7284",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "[TGA 2026]넥슨 '빈딕투스: 디파잉 페이트', 내년 1월 PC·콘솔 공개 테스트",
+      "url": "https://n.news.naver.com/article/030/0003496055?type=journalists",
+      "published_at": "2026-12-11T14:16:16+09:00",
+      "sent_at": "2026-12-11T14:33:55.298071+09:00"
     }
   ],
-  "last_run_at": "2026-12-11T05:28:32.854195+00:00"
+  "last_run_at": "2026-12-11T05:33:36.949365+00:00"
 }
