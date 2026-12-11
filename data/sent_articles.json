@@ -745,7 +745,47 @@
       "url": "https://n.news.naver.com/article/030/0003496055?type=journalists",
       "published_at": "2026-12-11T14:16:16+09:00",
       "sent_at": "2026-12-11T14:33:55.298071+09:00"
+    },
+    {
+      "id": "40567638622ad436b3b1266ba8f4a4d282849428b0b137d5676ebd4e161687c2",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "스마일게이트, AAA 신작 '크로스파이어' 신규 트레일러 공개... 내년 출시",
+      "url": "https://n.news.naver.com/article/030/0003496080?type=journalists",
+      "published_at": "2026-12-11T23:59:59+09:00",
+      "sent_at": "2026-12-11T15:04:34.767877+09:00"
+    },
+    {
+      "id": "c4d18a844d8fcb5be1fee6dea2c84577e52bdbbecf44c69654f6b1fa619fb7a5",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "컴투스, 글로벌 게임개발 공모전 '컴:온' 개최... AI 게임 부문 신설",
+      "url": "https://n.news.naver.com/article/030/0003496079?type=journalists",
+      "published_at": "2026-12-11T23:59:59+09:00",
+      "sent_at": "2026-12-11T15:04:47.131907+09:00"
+    },
+    {
+      "id": "58c4c7dcd9b7bfee0eb515f7b4503ddb89545983fe01770dd21f5ab7036fc6b7",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "크래프톤, '펍지 유나이티드 2026' 그랜드 파이널 개막... 총상금 450만달러",
+      "url": "https://n.news.naver.com/article/030/0003496078?type=journalists",
+      "published_at": "2026-12-11T23:59:59+09:00",
+      "sent_at": "2026-12-11T15:04:59.741749+09:00"
+    },
+    {
+      "id": "efb6d13f8e34d14bb89d6de5cfdde55c113686e38e140dcf0f8540b93f1d9f60",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "[TGA 2026]CD 프로젝트 레드 '더 위쳐 4', 레이디 가가 출연... 2028년 출시 목표",
+      "url": "https://n.news.naver.com/article/030/0003496076?type=journalists",
+      "published_at": "2026-12-11T14:51:11+09:00",
+      "sent_at": "2026-12-11T15:05:02.338731+09:00"
     }
   ],
-  "last_run_at": "2026-12-11T05:59:15.634939+00:00"
+  "last_run_at": "2026-12-11T06:04:20.199682+00:00"
 }
