@@ -615,7 +615,27 @@
       "url": "https://n.news.naver.com/article/001/0016493231?type=journalists",
       "published_at": "2026-12-11T09:31:24+09:00",
       "sent_at": "2026-12-11T09:43:25.423081+09:00"
+    },
+    {
+      "id": "0b6fc7e0d86469243ab9c5ffdaeacf8ad3e3c4243ff16831ed5fe6958733b8da",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "시프트업, TGA서 언바운드 신작 3종 공개... 글로벌 PC·콘솔 시장 공략",
+      "url": "https://n.news.naver.com/article/030/0003495981?type=journalists",
+      "published_at": "2026-12-11T11:32:15+09:00",
+      "sent_at": "2026-12-11T11:45:17.378681+09:00"
+    },
+    {
+      "id": "31fce9a6a9b43d77b4f711e53ad066166a2e7d10fc21a1c48f2b17b0b9468855",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "넥슨 '빈딕투스: 디파잉 페이트' 내년 1월 오픈 베타 테스트",
+      "url": "https://n.news.naver.com/article/001/0016493739?type=journalists",
+      "published_at": "2026-12-11T11:27:55+09:00",
+      "sent_at": "2026-12-11T11:45:20.337305+09:00"
     }
   ],
-  "last_run_at": "2026-12-11T02:40:06.899774+00:00"
+  "last_run_at": "2026-12-11T02:45:10.981130+00:00"
 }
