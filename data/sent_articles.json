@@ -743,7 +743,17 @@
       "url": "https://n.news.naver.com/article/030/0003496134?type=journalists",
       "published_at": "2026-12-11T17:44:16+09:00",
       "sent_at": "2026-12-11T17:53:00.251781+09:00"
+    },
+    {
+      "id": "9f686b73b914ea8ea63e5c25787e1317938deeac587c57ba7df16e29f0489bd6",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "[게임위드인] 칩플레이션 비집고 들어오는 클라우드 게임 대세 될까",
+      "url": "https://n.news.naver.com/article/001/0016495230?type=journalists",
+      "published_at": "2026-12-12T11:00:01+09:00",
+      "sent_at": "2026-12-12T11:14:08.015396+09:00"
     }
   ],
-  "last_run_at": "2026-12-12T02:08:59.534795+00:00"
+  "last_run_at": "2026-12-12T02:14:03.415775+00:00"
 }
