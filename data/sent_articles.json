@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "1e719d0a34316a97217a2bc26dacad49fb74e56423e3b7117ea7a5c9cb323377",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출은 미확인\"",
-      "url": "https://n.news.naver.com/article/001/0016483155?type=journalists",
-      "published_at": "2026-12-07T08:05:06+09:00",
-      "sent_at": "2026-12-07T08:24:19.092064+09:00"
-    },
-    {
       "id": "d4bf963114ecf3551e63fcd0a890914d8ac6d1917dd117ba5e74b01bba52d56e",
       "reporter": "박정은",
       "press": "전자신문",
@@ -755,5 +745,5 @@
       "sent_at": "2026-12-13T16:15:39.370729+09:00"
     }
   ],
-  "last_run_at": "2026-12-13T23:24:02.967518+00:00"
+  "last_run_at": "2026-12-13T23:29:06.628541+00:00"
 }
