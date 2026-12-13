@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "d4bf963114ecf3551e63fcd0a890914d8ac6d1917dd117ba5e74b01bba52d56e",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "넷마블 '페이트/그랜드 오더', 내년 6월 2부 종장... AGF서 상반기 로드맵 공개",
-      "url": "https://n.news.naver.com/article/030/0003493799?type=journalists",
-      "published_at": "2026-12-07T08:32:15+09:00",
-      "sent_at": "2026-12-07T08:44:40.933409+09:00"
-    },
-    {
       "id": "e8bc6b7077d5cfa3649867ea4e9370083ff4e380d7a77f7ebf843578b63e742d",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -745,5 +735,5 @@
       "sent_at": "2026-12-13T16:15:39.370729+09:00"
     }
   ],
-  "last_run_at": "2026-12-13T23:44:17.892992+00:00"
+  "last_run_at": "2026-12-13T23:49:21.478886+00:00"
 }
