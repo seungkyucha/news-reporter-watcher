@@ -761,7 +761,19 @@
       "url": "https://n.news.naver.com/article/001/0016497177?type=journalists",
       "published_at": "2026-12-14T10:59:10+09:00",
       "sent_at": "2026-12-14T11:17:08.874093+09:00"
+    },
+    {
+      "id": "16f968607d622f6319b71a97c086b0763781ae84ccf076d875c198f11d8cf87d",
+      "reporter": "서정근",
+      "press": "MTN",
+      "extra_channels": [
+        "seo"
+      ],
+      "title": "[단독]엑스엘게임즈 30여명 규모로 일단 '존속'...원 계열에 '아키에이지...",
+      "url": "https://news.mtn.co.kr/article/2026121412260382031",
+      "published_at": "Mon, 14 Dec 2026 12:52:00 +0900",
+      "sent_at": "2026-12-14T12:53:49.992137+09:00"
     }
   ],
-  "last_run_at": "2026-12-14T03:48:41.484275+00:00"
+  "last_run_at": "2026-12-14T03:53:45.704777+00:00"
 }
