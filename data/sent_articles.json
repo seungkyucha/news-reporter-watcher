@@ -705,7 +705,17 @@
       "url": "https://n.news.naver.com/article/001/0016497980?type=journalists",
       "published_at": "2026-12-14T15:17:46+09:00",
       "sent_at": "2026-12-14T15:36:26.230458+09:00"
+    },
+    {
+      "id": "c4b374453d82cdb3be58a6162c4c689997bd67692420223cf9dc42edb8fd3765",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "사전예약 3500만명 '실버 팰리스' 상륙... 中 서브컬처 대작의 공습",
+      "url": "https://n.news.naver.com/article/030/0003496771?type=journalists",
+      "published_at": "2026-12-14T16:01:34+09:00",
+      "sent_at": "2026-12-14T16:17:04.073450+09:00"
     }
   ],
-  "last_run_at": "2026-12-14T07:11:55.223329+00:00"
+  "last_run_at": "2026-12-14T07:16:59.427272+00:00"
 }
