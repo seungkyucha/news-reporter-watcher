@@ -753,7 +753,17 @@
       "url": "https://n.news.naver.com/article/001/0016496982?type=journalists",
       "published_at": "2026-12-14T10:09:26+09:00",
       "sent_at": "2026-12-14T10:21:10.146339+09:00"
+    },
+    {
+      "id": "4b6b4ed005d516f8a506867a54edccab8d77610c5d7a72380f955fdbd82da78f",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "[인사] SOOP",
+      "url": "https://n.news.naver.com/article/001/0016483692?type=journalists",
+      "published_at": "2026-12-14T23:59:59+09:00",
+      "sent_at": "2026-12-14T11:06:58.259005+09:00"
     }
   ],
-  "last_run_at": "2026-12-14T02:01:39.609028+00:00"
+  "last_run_at": "2026-12-14T02:06:43.915712+00:00"
 }
