@@ -743,7 +743,17 @@
       "url": "https://n.news.naver.com/article/001/0016496778?type=journalists",
       "published_at": "2026-12-14T23:59:59+09:00",
       "sent_at": "2026-12-14T09:45:33.952126+09:00"
+    },
+    {
+      "id": "6a921cf390739032067ea240cc4a8dac473fc4e80be77a0a1223c20c16747a9d",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "크런치롤, 에픽게임즈 스토어 진출... 애니메이션 구독 서비스에 PC 게임 결합",
+      "url": "https://n.news.naver.com/article/030/0003496470?type=journalists",
+      "published_at": "2026-12-14T10:01:16+09:00",
+      "sent_at": "2026-12-14T10:16:02.724094+09:00"
     }
   ],
-  "last_run_at": "2026-12-14T01:10:52.986916+00:00"
+  "last_run_at": "2026-12-14T01:15:57.428794+00:00"
 }
