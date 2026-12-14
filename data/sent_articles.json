@@ -705,7 +705,17 @@
       "url": "https://n.news.naver.com/article/030/0003496771?type=journalists",
       "published_at": "2026-12-14T16:01:34+09:00",
       "sent_at": "2026-12-14T16:17:04.073450+09:00"
+    },
+    {
+      "id": "2f7f648ac714e48163b8f772b2625fa2210022943660c20bec3d59cc28a8e532",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "넥슨, 베트남서 'FC 온라인' 대회…한국 대표 3인 출전",
+      "url": "https://n.news.naver.com/article/001/0016498372?type=journalists",
+      "published_at": "2026-12-14T16:50:43+09:00",
+      "sent_at": "2026-12-14T17:03:09.065278+09:00"
     }
   ],
-  "last_run_at": "2026-12-14T07:57:58.944697+00:00"
+  "last_run_at": "2026-12-14T08:03:03.540480+00:00"
 }
