@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "id": "eab26f8ec0f510c718b98da7d9d4e26d83c1c2a7755401610f8bceeafe3ecb3e",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "게임위, 해외 게임사 대상 확률형 아이템 정보공개 세미나",
-      "url": "https://n.news.naver.com/article/001/0016484351?type=journalists",
-      "published_at": "2026-12-07T14:19:47+09:00",
-      "sent_at": "2026-12-07T14:35:24.835921+09:00"
-    },
-    {
-      "id": "6e1c7b574c8185ce66fecabf722ec3e0c7fb3b07f3e3350c341439a4f915e0c8",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "LoL 카드게임 '리프트바운드' 한국 챔피언에 박찬",
-      "url": "https://n.news.naver.com/article/001/0016484326?type=journalists",
-      "published_at": "2026-12-07T14:15:34+09:00",
-      "sent_at": "2026-12-07T14:35:27.871603+09:00"
-    },
-    {
       "id": "6cf5600e4476a913c4abb079944457acd684b96db2a57ed6f72eddcfac4bd6b0",
       "reporter": "박정은",
       "press": "전자신문",
@@ -765,5 +745,5 @@
       "sent_at": "2026-12-14T13:34:29.272141+09:00"
     }
   ],
-  "last_run_at": "2026-12-14T05:35:20.699164+00:00"
+  "last_run_at": "2026-12-14T05:40:25.130245+00:00"
 }
