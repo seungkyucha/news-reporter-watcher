@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "edbf009080259d0566c961754d9ef78f2323861c0e5a5cd1eb32e472186eaf1c",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "코리아보드게임즈, 아이파크몰 용산점에 플래그십 스토어 오픈",
-      "url": "https://n.news.naver.com/article/030/0003494048?type=journalists",
-      "published_at": "2026-12-07T14:03:22+09:00",
-      "sent_at": "2026-12-07T14:15:06.349512+09:00"
-    },
-    {
       "id": "eab26f8ec0f510c718b98da7d9d4e26d83c1c2a7755401610f8bceeafe3ecb3e",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -775,5 +765,5 @@
       "sent_at": "2026-12-14T13:34:29.272141+09:00"
     }
   ],
-  "last_run_at": "2026-12-14T05:15:03.512341+00:00"
+  "last_run_at": "2026-12-14T05:20:07.781336+00:00"
 }
