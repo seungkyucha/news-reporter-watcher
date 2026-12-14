@@ -695,7 +695,17 @@
       "url": "https://news.mtn.co.kr/article/2026121414423141199",
       "published_at": "Mon, 14 Dec 2026 15:24:00 +0900",
       "sent_at": "2026-12-14T15:26:10.699738+09:00"
+    },
+    {
+      "id": "b2f2d350fde8dba557d4a00b3b3312371bff96c2eae0fd9e7e69da8978ed4d49",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "에픽게임즈, 언리얼 엔진 5.9 출시…AI로 반복작업 자동화",
+      "url": "https://n.news.naver.com/article/001/0016497980?type=journalists",
+      "published_at": "2026-12-14T15:17:46+09:00",
+      "sent_at": "2026-12-14T15:36:26.230458+09:00"
     }
   ],
-  "last_run_at": "2026-12-14T06:31:15.045642+00:00"
+  "last_run_at": "2026-12-14T06:36:19.334335+00:00"
 }
