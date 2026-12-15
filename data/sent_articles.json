@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "ed42cc2201c93c2ab69b880ff45ddf5704fd1b84d5009e2b18c52e9474ef989e",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "카카오게임즈 '아키에이지S', 공식 홈페이지 오픈... 내년 1월 코어테스트",
-      "url": "https://n.news.naver.com/article/030/0003494608?type=journalists",
-      "published_at": "2026-12-08T16:06:18+09:00",
-      "sent_at": "2026-12-08T16:24:58.043739+09:00"
-    },
-    {
       "id": "856e63cdef3bc0c39f67c9f3a7e898c4d5a9f874f586f5fbc6c10ff3a65d4fbd",
       "reporter": "박정은",
       "press": "전자신문",
@@ -695,5 +685,5 @@
       "sent_at": "2026-12-15T15:24:50.907775+09:00"
     }
   ],
-  "last_run_at": "2026-12-15T07:20:38.514685+00:00"
+  "last_run_at": "2026-12-15T07:25:43.251244+00:00"
 }
