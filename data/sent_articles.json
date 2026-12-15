@@ -703,7 +703,17 @@
       "url": "https://n.news.naver.com/article/030/0003497135?type=journalists",
       "published_at": "2026-12-15T14:28:20+09:00",
       "sent_at": "2026-12-15T14:43:45.765955+09:00"
+    },
+    {
+      "id": "9f8510729442c99c80f995de78caa32390e3ba8c88f21ab67e5c08b24df24e18",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "게임산업협회·경콘진, 기능성 게임 사회적 가치 알린다",
+      "url": "https://n.news.naver.com/article/030/0003497150?type=journalists",
+      "published_at": "2026-12-15T23:59:59+09:00",
+      "sent_at": "2026-12-15T14:54:08.060512+09:00"
     }
   ],
-  "last_run_at": "2026-12-15T05:48:48.771112+00:00"
+  "last_run_at": "2026-12-15T05:53:52.988783+00:00"
 }
