@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "381a978ffd69967cab00b63484a2ab40ae811ab52a4785e96dbb2bd1b8afbd8d",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "[코리아 인디게임 쇼케이스]교토·부산·쾰른서 이용자 만난 K인디게임, 스팀 '찜' 4만5400건 증가",
-      "url": "https://n.news.naver.com/article/030/0003494567?type=journalists",
-      "published_at": "2026-12-08T15:14:12+09:00",
-      "sent_at": "2026-12-08T15:23:49.575470+09:00"
-    },
-    {
       "id": "fef4df4ade1b0f6b76068ac8a36063f49cc793b10268035c31179dc75a9126fc",
       "reporter": "박정은",
       "press": "전자신문",
@@ -723,7 +713,17 @@
       "url": "https://n.news.naver.com/article/030/0003497155?type=journalists",
       "published_at": "2026-12-15T14:54:17+09:00",
       "sent_at": "2026-12-15T15:04:20.211464+09:00"
+    },
+    {
+      "id": "539d8feda8d900c7d53318a792067303be0aba6dd687435d0683ff99f7a61ad8",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "넥슨재단, 서울대병원 넥슨어린이통합케어센터 운영기금 전달",
+      "url": "https://n.news.naver.com/article/001/0016500458?type=journalists",
+      "published_at": "2026-12-15T23:59:59+09:00",
+      "sent_at": "2026-12-15T15:24:50.907775+09:00"
     }
   ],
-  "last_run_at": "2026-12-15T06:19:32.069721+00:00"
+  "last_run_at": "2026-12-15T06:24:36.186978+00:00"
 }
