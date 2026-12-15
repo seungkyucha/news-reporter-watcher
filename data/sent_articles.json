@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "cb6715192c46ea8dbb0641ff1e714314468d85ee026bac286c97d231bb4a65f0",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "라이엇게임즈, 로블록스에 LoL 기반 게임 2종 공개",
-      "url": "https://n.news.naver.com/article/001/0016486124?type=journalists",
-      "published_at": "2026-12-08T11:28:29+09:00",
-      "sent_at": "2026-12-08T11:45:11.032281+09:00"
-    },
-    {
       "id": "c33e18db5a26a1c876f351070b095ed369710526d5497e3f0673de33db4c9815",
       "reporter": "서정근",
       "press": "MTN",
@@ -687,5 +677,5 @@
       "sent_at": "2026-12-15T10:19:15.671910+09:00"
     }
   ],
-  "last_run_at": "2026-12-15T02:40:24.017649+00:00"
+  "last_run_at": "2026-12-15T02:45:28.596284+00:00"
 }
