@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "892fc0df7b1ec06001582fb3f9dedfa29e20fb89a5737bdbe64b00d61de43ec4",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "[속보] NHN페이코 해킹으로 개인정보 570만건 유출…\"결제정보 미포함\"",
-      "url": "https://n.news.naver.com/article/001/0016486501?type=journalists",
-      "published_at": "2026-12-08T13:41:56+09:00",
-      "sent_at": "2026-12-08T14:02:35.218398+09:00"
-    },
-    {
       "id": "381a978ffd69967cab00b63484a2ab40ae811ab52a4785e96dbb2bd1b8afbd8d",
       "reporter": "박정은",
       "press": "전자신문",
@@ -665,5 +655,5 @@
       "sent_at": "2026-12-15T10:19:15.671910+09:00"
     }
   ],
-  "last_run_at": "2026-12-15T04:57:33.606184+00:00"
+  "last_run_at": "2026-12-15T05:02:38.043392+00:00"
 }
