@@ -723,7 +723,17 @@
       "url": "https://n.news.naver.com/article/030/0003497616?type=journalists",
       "published_at": "2026-12-16T14:12:19+09:00",
       "sent_at": "2026-12-16T14:27:07.734307+09:00"
+    },
+    {
+      "id": "0c25694f19a24b02eb94975e58a802f3ad957417260b3b59520fc68ea412f365",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "아이템매니아, 거래 사이트 전면 개편…계정거래 전용 페이지 신설",
+      "url": "https://n.news.naver.com/article/030/0003497620?type=journalists",
+      "published_at": "2026-12-16T14:16:17+09:00",
+      "sent_at": "2026-12-16T14:37:20.190500+09:00"
     }
   ],
-  "last_run_at": "2026-12-16T05:32:10.872451+00:00"
+  "last_run_at": "2026-12-16T05:37:15.573446+00:00"
 }
