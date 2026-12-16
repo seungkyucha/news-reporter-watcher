@@ -1,46 +1,6 @@
 {
   "sent": [
     {
-      "id": "ccbb2fd977908bbb1b2ec3197b3e81234bda49646151a587a51fec36bc7000f9",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "진성건 넷마블네오 이사, 대한민국 콘텐츠대상 대통령 표창",
-      "url": "https://n.news.naver.com/article/030/0003495040?type=journalists",
-      "published_at": "2026-12-09T15:02:14+09:00",
-      "sent_at": "2026-12-09T15:16:25.471436+09:00"
-    },
-    {
-      "id": "dd756b82147076a2d23c1ce12295c35eb77f44416b79009fa7d2d0c5c7eb7152",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "전용준 e스포츠 캐스터, 대한민국 콘텐츠대상 대통령 표창",
-      "url": "https://n.news.naver.com/article/030/0003495037?type=journalists",
-      "published_at": "2026-12-09T23:59:59+09:00",
-      "sent_at": "2026-12-09T15:16:37.723059+09:00"
-    },
-    {
-      "id": "50562e6a5623e83649124b073effae96fa77ba363367bcf8a21e507334a4d560",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "스마일게이트 여병호 실장, 대한민국 콘텐츠대상 국무총리 표창",
-      "url": "https://n.news.naver.com/article/030/0003495028?type=journalists",
-      "published_at": "2026-12-09T23:59:59+09:00",
-      "sent_at": "2026-12-09T15:16:49.950433+09:00"
-    },
-    {
-      "id": "b889ed17abf69d02a217c212dcf1dd645459b517b38a513e2cc8f47e3940c297",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "[리뷰] 클라우드 게임의 미래? '플레이스테이션 포털' 써보니",
-      "url": "https://n.news.naver.com/article/001/0016489347?type=journalists",
-      "published_at": "2026-12-09T23:59:59+09:00",
-      "sent_at": "2026-12-09T15:17:03.127771+09:00"
-    },
-    {
       "id": "a804b4ef484a5c8043fa7dc30379a88baeea6d597cd26e9a871cdbe960a4e273",
       "reporter": "박정은",
       "press": "전자신문",
@@ -725,5 +685,5 @@
       "sent_at": "2026-12-16T14:37:20.190500+09:00"
     }
   ],
-  "last_run_at": "2026-12-16T06:12:53.026202+00:00"
+  "last_run_at": "2026-12-16T06:17:57.330383+00:00"
 }
