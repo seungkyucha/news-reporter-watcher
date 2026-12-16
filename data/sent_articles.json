@@ -693,7 +693,17 @@
       "url": "https://n.news.naver.com/article/001/0016503972?type=journalists",
       "published_at": "2026-12-17T07:00:05+09:00",
       "sent_at": "2026-12-17T07:13:28.093321+09:00"
+    },
+    {
+      "id": "e7357dd13de0debc821ab748f5773a09518327234668a5a92838db92f9d67535",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "펄어비스, '도깨비' 개발 현황 5년만에 공개…2028년 출시 예고",
+      "url": "https://n.news.naver.com/article/001/0016504021?type=journalists",
+      "published_at": "2026-12-17T07:46:15+09:00",
+      "sent_at": "2026-12-17T08:04:23.025875+09:00"
     }
   ],
-  "last_run_at": "2026-12-16T22:59:08.640316+00:00"
+  "last_run_at": "2026-12-16T23:04:14.929687+00:00"
 }
