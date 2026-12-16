@@ -673,7 +673,17 @@
       "url": "https://n.news.naver.com/article/030/0003497620?type=journalists",
       "published_at": "2026-12-16T14:16:17+09:00",
       "sent_at": "2026-12-16T14:37:20.190500+09:00"
+    },
+    {
+      "id": "8d6f7d0b423b79c6bd1860be7181b10e805df0a70005a2ce814e7520830f78a9",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "배틀그라운드 '펍지 유나이티드' 폐막…디플러스 기아 우승",
+      "url": "https://n.news.naver.com/article/001/0016503238?type=journalists",
+      "published_at": "2026-12-16T15:44:43+09:00",
+      "sent_at": "2026-12-16T15:53:34.938530+09:00"
     }
   ],
-  "last_run_at": "2026-12-16T06:48:25.106023+00:00"
+  "last_run_at": "2026-12-16T06:53:29.582831+00:00"
 }
