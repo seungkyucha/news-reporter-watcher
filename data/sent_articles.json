@@ -703,7 +703,17 @@
       "url": "https://n.news.naver.com/article/030/0003498175?type=journalists",
       "published_at": "2026-12-17T23:59:59+09:00",
       "sent_at": "2026-12-17T16:22:47.764556+09:00"
+    },
+    {
+      "id": "f8030479378593b1c0887759cae88597ef7c8329fd05365c42f41fca5d040363",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "엔씨, 1천683억원에 유럽 리워드 플랫폼 '스크램블리' 인수(종합)",
+      "url": "https://n.news.naver.com/article/001/0016506138?type=journalists",
+      "published_at": "2026-12-17T16:45:44+09:00",
+      "sent_at": "2026-12-17T17:03:24.213311+09:00"
     }
   ],
-  "last_run_at": "2026-12-17T07:58:14.681043+00:00"
+  "last_run_at": "2026-12-17T08:03:18.890593+00:00"
 }
