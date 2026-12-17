@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "f12d202fe0e3ba73f34bd873f1ac2f3defaff978d2dee417c3607704181f8353",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "AI발 전방위 해킹에 국내 게임업계도 '초비상'…인력 충원 나서",
-      "url": "https://n.news.naver.com/article/001/0016491150?type=journalists",
-      "published_at": "2026-12-10T23:59:59+09:00",
-      "sent_at": "2026-12-10T11:46:53.078206+09:00"
-    },
-    {
       "id": "c151f51b317834882e12322ada44cb7e13f48e3e97f173256bf4232d692e24f8",
       "reporter": "박정은",
       "press": "전자신문",
@@ -735,5 +725,5 @@
       "sent_at": "2026-12-17T11:23:12.393028+09:00"
     }
   ],
-  "last_run_at": "2026-12-17T02:43:26.154184+00:00"
+  "last_run_at": "2026-12-17T02:48:29.945402+00:00"
 }
