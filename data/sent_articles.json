@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "e04c38ba07aa0a7930f617485c9741d13cd3f33a3b30500183952bdf31dc87ef",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "\"유니티 7로 가는 다리\" 유니티, 6.7 LTS 출시",
-      "url": "https://n.news.naver.com/article/001/0016490598?type=journalists",
-      "published_at": "2026-12-10T09:51:52+09:00",
-      "sent_at": "2026-12-10T10:05:00.519321+09:00"
-    },
-    {
       "id": "d0fca922228ea17009c6b762736fda3fccda04597ad461bcd0367c6ed7d4b0f7",
       "reporter": "박정은",
       "press": "전자신문",
@@ -685,5 +675,5 @@
       "sent_at": "2026-12-17T08:04:23.025875+09:00"
     }
   ],
-  "last_run_at": "2026-12-17T01:01:08.037748+00:00"
+  "last_run_at": "2026-12-17T01:06:12.168174+00:00"
 }
