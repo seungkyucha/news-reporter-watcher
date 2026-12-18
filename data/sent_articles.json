@@ -725,7 +725,17 @@
       "url": "https://news.mtn.co.kr/article/2026121810101851801",
       "published_at": "Fri, 18 Dec 2026 10:12:00 +0900",
       "sent_at": "2026-12-18T10:14:18.785701+09:00"
+    },
+    {
+      "id": "5bedea393b760de7e0f0c8729af7419b0c95cfeebbd6512ba28e8d5f27e09c4c",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "엔씨, 내년 김택진 단독대표 체제 전환…박병무 퇴임",
+      "url": "https://n.news.naver.com/article/001/0016507112?type=journalists",
+      "published_at": "2026-12-18T10:27:25+09:00",
+      "sent_at": "2026-12-18T10:44:50.976226+09:00"
     }
   ],
-  "last_run_at": "2026-12-18T01:39:41.217437+00:00"
+  "last_run_at": "2026-12-18T01:44:45.872024+00:00"
 }
