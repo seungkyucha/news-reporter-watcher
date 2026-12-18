@@ -595,7 +595,17 @@
       "url": "https://n.news.naver.com/article/001/0016508034?type=journalists",
       "published_at": "2026-12-18T23:59:59+09:00",
       "sent_at": "2026-12-18T16:15:19.198912+09:00"
+    },
+    {
+      "id": "bb6cd58e4f0becf7c8144aaf4de5d73a0741d83f1a7257f8ef7d1a356e1aa535",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "넥슨 '데이브 더 다이버', 모드 공식 지원…내년 신작 소식",
+      "url": "https://n.news.naver.com/article/001/0016508272?type=journalists",
+      "published_at": "2026-12-18T17:31:48+09:00",
+      "sent_at": "2026-12-18T17:47:10.489626+09:00"
     }
   ],
-  "last_run_at": "2026-12-18T08:41:59.485001+00:00"
+  "last_run_at": "2026-12-18T08:47:04.233848+00:00"
 }
