@@ -703,7 +703,17 @@
       "url": "https://n.news.naver.com/article/030/0003498219?type=journalists",
       "published_at": "2026-12-17T17:10:18+09:00",
       "sent_at": "2026-12-17T17:23:42.443414+09:00"
+    },
+    {
+      "id": "2f3be84d8e14f6bbc9ddf5a88384e3b54231ca54fa30c7f0508db0dc9c3ef87e",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "'명조: 워더링 웨이브', 연극으로 만난다…연말 강남서 팝업",
+      "url": "https://n.news.naver.com/article/001/0016506996?type=journalists",
+      "published_at": "2026-12-18T09:44:29+09:00",
+      "sent_at": "2026-12-18T09:53:58.461412+09:00"
     }
   ],
-  "last_run_at": "2026-12-18T00:48:48.107404+00:00"
+  "last_run_at": "2026-12-18T00:53:52.666918+00:00"
 }
