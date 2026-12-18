@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "b45139a648ca840fa44110347ec1da8937199bf9cca9f90abf7b14167ce3265f",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "카카오게임즈, '패스 오브 엑자일 2' 12일 정식 출시",
-      "url": "https://n.news.naver.com/article/001/0016494063?type=journalists",
-      "published_at": "2026-12-11T13:50:12+09:00",
-      "sent_at": "2026-12-11T14:02:59.721433+09:00"
-    },
-    {
       "id": "2820105f5cddbc043e98fcdd697e87262a08f7aedaf425286831a3d28dcecd34",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -705,7 +695,17 @@
       "url": "https://n.news.naver.com/article/001/0016507289?type=journalists",
       "published_at": "2026-12-18T11:06:17+09:00",
       "sent_at": "2026-12-18T11:25:36.836067+09:00"
+    },
+    {
+      "id": "77b14a448c7b84e9cf9fc9dc2396b1ce7ee0c68bca970e36a68f0c4844696987",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "연말 추위 녹인 '비버롹스 2026'…105개 인디게임 한자리에",
+      "url": "https://n.news.naver.com/article/001/0016507622?type=journalists",
+      "published_at": "2026-12-18T13:51:56+09:00",
+      "sent_at": "2026-12-18T14:03:10.769987+09:00"
     }
   ],
-  "last_run_at": "2026-12-18T04:58:01.336735+00:00"
+  "last_run_at": "2026-12-18T05:03:05.684193+00:00"
 }
