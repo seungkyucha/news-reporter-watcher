@@ -713,7 +713,19 @@
       "url": "https://n.news.naver.com/article/001/0016506996?type=journalists",
       "published_at": "2026-12-18T09:44:29+09:00",
       "sent_at": "2026-12-18T09:53:58.461412+09:00"
+    },
+    {
+      "id": "8ebf7468e3758e324d389f126465daf5037ff621d190f7c5ed0bda0e54230c63",
+      "reporter": "서정근",
+      "press": "MTN",
+      "extra_channels": [
+        "seo"
+      ],
+      "title": "[단독]엔씨 박병무 대표 퇴임...김택진 단독대표 체제로",
+      "url": "https://news.mtn.co.kr/article/2026121810101851801",
+      "published_at": "Fri, 18 Dec 2026 10:12:00 +0900",
+      "sent_at": "2026-12-18T10:14:18.785701+09:00"
     }
   ],
-  "last_run_at": "2026-12-18T01:09:10.009271+00:00"
+  "last_run_at": "2026-12-18T01:14:14.478634+00:00"
 }
