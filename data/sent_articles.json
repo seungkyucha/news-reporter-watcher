@@ -595,7 +595,17 @@
       "url": "https://n.news.naver.com/article/001/0016508630?type=journalists",
       "published_at": "2026-12-19T07:01:01+09:00",
       "sent_at": "2026-12-19T07:17:16.892218+09:00"
+    },
+    {
+      "id": "4a29b58aa5b5c04278a319a89e142bb6fe3aea7b1fd975f2b5191b1c57b02ffe",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "[인터뷰] '던전앤파이터' 박종민 디렉터 \"게임 서사 전면 리뉴얼도 검토\"",
+      "url": "https://n.news.naver.com/article/001/0016509137?type=journalists",
+      "published_at": "2026-12-19T16:18:05+09:00",
+      "sent_at": "2026-12-19T16:35:44.589343+09:00"
     }
   ],
-  "last_run_at": "2026-12-19T07:30:33.807863+00:00"
+  "last_run_at": "2026-12-19T07:35:39.013420+00:00"
 }
