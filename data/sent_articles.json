@@ -605,7 +605,17 @@
       "url": "https://n.news.naver.com/article/001/0016509137?type=journalists",
       "published_at": "2026-12-19T16:18:05+09:00",
       "sent_at": "2026-12-19T16:35:44.589343+09:00"
+    },
+    {
+      "id": "30a2bab262eee65ef8dade1a54ddeeb2830506a72f1b067ee4fa090ac9813874",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "던전앤파이터·로스트아크 연말 팬 축제에 킨텍스 '북적'",
+      "url": "https://n.news.naver.com/article/001/0016509177?type=journalists",
+      "published_at": "2026-12-19T16:53:27+09:00",
+      "sent_at": "2026-12-19T17:06:13.715626+09:00"
     }
   ],
-  "last_run_at": "2026-12-19T08:01:03.485353+00:00"
+  "last_run_at": "2026-12-19T08:06:07.711546+00:00"
 }
