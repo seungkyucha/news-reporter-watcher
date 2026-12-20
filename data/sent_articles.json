@@ -615,7 +615,17 @@
       "url": "https://n.news.naver.com/article/001/0016509506?type=journalists",
       "published_at": "2026-12-20T10:00:47+09:00",
       "sent_at": "2026-12-20T10:15:40.340198+09:00"
+    },
+    {
+      "id": "d6f33258666ea861b3796bd4cc72313088a7a4df32d81a6799c9f2eb58b75578",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "작년 e스포츠 산업규모 11.8% 증가…\"지역 소비 증진 기여\"",
+      "url": "https://n.news.naver.com/article/001/0016510423?type=journalists",
+      "published_at": "2026-12-21T08:43:50+09:00",
+      "sent_at": "2026-12-21T08:55:20.080600+09:00"
     }
   ],
-  "last_run_at": "2026-12-20T23:50:10.894214+00:00"
+  "last_run_at": "2026-12-20T23:55:15.217437+00:00"
 }
