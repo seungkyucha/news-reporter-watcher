@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "dca5eb3cd5dc1f3a44cb3010460514a7daa10d4a668091aeccc655311cf234db",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "K게임, 글로벌 PC·콘솔 시장 공략 가속…TGA서 기대작 잇달아 공개",
-      "url": "https://n.news.naver.com/article/030/0003496326?type=journalists",
-      "published_at": "2026-12-13T16:01:12+09:00",
-      "sent_at": "2026-12-13T16:15:39.370729+09:00"
-    },
-    {
       "id": "8a6d75e2b26dcf474aa15bc827232e78c77d8a6021e6e5aa566f4f52a94441fe",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -627,5 +617,5 @@
       "sent_at": "2026-12-20T10:15:40.340198+09:00"
     }
   ],
-  "last_run_at": "2026-12-20T07:10:39.625376+00:00"
+  "last_run_at": "2026-12-20T07:15:43.411723+00:00"
 }
