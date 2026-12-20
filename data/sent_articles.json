@@ -615,7 +615,17 @@
       "url": "https://n.news.naver.com/article/001/0016509177?type=journalists",
       "published_at": "2026-12-19T16:53:27+09:00",
       "sent_at": "2026-12-19T17:06:13.715626+09:00"
+    },
+    {
+      "id": "95bb721d76d59fd4f043fc8de2e2670d41f996336ff6e889f1cea6a40a4f4362",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "한류 다음 단계는?…고삼석 교수, '넥스트 코리안 웨이브' 출간",
+      "url": "https://n.news.naver.com/article/001/0016509506?type=journalists",
+      "published_at": "2026-12-20T10:00:47+09:00",
+      "sent_at": "2026-12-20T10:15:40.340198+09:00"
     }
   ],
-  "last_run_at": "2026-12-20T01:10:32.480688+00:00"
+  "last_run_at": "2026-12-20T01:15:36.183543+00:00"
 }
