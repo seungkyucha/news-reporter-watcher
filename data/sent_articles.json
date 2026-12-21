@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "e4271c08a24a1a134d26e746335ae168cd693619b8dfa14e917cb5f824c557f2",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "SOOP, 로블록스와 장기 협업 추진…전용 체험 공개",
-      "url": "https://n.news.naver.com/article/001/0016496982?type=journalists",
-      "published_at": "2026-12-14T10:09:26+09:00",
-      "sent_at": "2026-12-14T10:21:10.146339+09:00"
-    },
-    {
       "id": "4b6b4ed005d516f8a506867a54edccab8d77610c5d7a72380f955fdbd82da78f",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -597,5 +587,5 @@
       "sent_at": "2026-12-21T08:55:20.080600+09:00"
     }
   ],
-  "last_run_at": "2026-12-21T01:16:26.804180+00:00"
+  "last_run_at": "2026-12-21T01:21:31.157668+00:00"
 }
