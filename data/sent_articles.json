@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "id": "8a6d75e2b26dcf474aa15bc827232e78c77d8a6021e6e5aa566f4f52a94441fe",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "네오위즈, 샌드박스네트워크와 '고양이와 스프' 놀이북 출간",
-      "url": "https://n.news.naver.com/article/001/0016496794?type=journalists",
-      "published_at": "2026-12-14T23:59:59+09:00",
-      "sent_at": "2026-12-14T09:45:21.398208+09:00"
-    },
-    {
-      "id": "9d1af9129d5fdfe040631f4a5cbc372af3b46b86b96f0d3cb1f16d5d1badc266",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "POE 2, 출시 이틀만에 스팀서 68만 접속…흥행몰이 성공",
-      "url": "https://n.news.naver.com/article/001/0016496778?type=journalists",
-      "published_at": "2026-12-14T23:59:59+09:00",
-      "sent_at": "2026-12-14T09:45:33.952126+09:00"
-    },
-    {
       "id": "6a921cf390739032067ea240cc4a8dac473fc4e80be77a0a1223c20c16747a9d",
       "reporter": "박정은",
       "press": "전자신문",
@@ -627,5 +607,5 @@
       "sent_at": "2026-12-21T08:55:20.080600+09:00"
     }
   ],
-  "last_run_at": "2026-12-21T00:40:56.499444+00:00"
+  "last_run_at": "2026-12-21T00:46:00.779535+00:00"
 }
