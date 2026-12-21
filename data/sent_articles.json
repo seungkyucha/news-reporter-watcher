@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "b2f2d350fde8dba557d4a00b3b3312371bff96c2eae0fd9e7e69da8978ed4d49",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "에픽게임즈, 언리얼 엔진 5.9 출시…AI로 반복작업 자동화",
-      "url": "https://n.news.naver.com/article/001/0016497980?type=journalists",
-      "published_at": "2026-12-14T15:17:46+09:00",
-      "sent_at": "2026-12-14T15:36:26.230458+09:00"
-    },
-    {
       "id": "c4b374453d82cdb3be58a6162c4c689997bd67692420223cf9dc42edb8fd3765",
       "reporter": "박정은",
       "press": "전자신문",
@@ -543,5 +533,5 @@
       "sent_at": "2026-12-21T10:57:04.953067+09:00"
     }
   ],
-  "last_run_at": "2026-12-21T06:36:12.601248+00:00"
+  "last_run_at": "2026-12-21T06:41:16.511038+00:00"
 }
