@@ -585,7 +585,17 @@
       "url": "https://n.news.naver.com/article/001/0016510423?type=journalists",
       "published_at": "2026-12-21T08:43:50+09:00",
       "sent_at": "2026-12-21T08:55:20.080600+09:00"
+    },
+    {
+      "id": "3eba85eba6844aca173b4d9db31aed455ffbba6a3676ca51a82430183744b913",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "스마일게이트 인디게임축제 '비버롹스', 역대최다 1만8천명 관람",
+      "url": "https://n.news.naver.com/article/001/0016510888?type=journalists",
+      "published_at": "2026-12-21T10:43:40+09:00",
+      "sent_at": "2026-12-21T10:57:04.953067+09:00"
     }
   ],
-  "last_run_at": "2026-12-21T01:51:56.079997+00:00"
+  "last_run_at": "2026-12-21T01:57:00.264945+00:00"
 }
