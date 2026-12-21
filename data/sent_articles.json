@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "4b6b4ed005d516f8a506867a54edccab8d77610c5d7a72380f955fdbd82da78f",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "[인사] SOOP",
-      "url": "https://n.news.naver.com/article/001/0016483692?type=journalists",
-      "published_at": "2026-12-14T23:59:59+09:00",
-      "sent_at": "2026-12-14T11:06:58.259005+09:00"
-    },
-    {
       "id": "a6ed0c182a41268d8fe58747bae2a49dda9cf5d9fc5aa28e1e4f4ab54180c14b",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -597,5 +587,5 @@
       "sent_at": "2026-12-21T10:57:04.953067+09:00"
     }
   ],
-  "last_run_at": "2026-12-21T02:02:07.720852+00:00"
+  "last_run_at": "2026-12-21T02:07:27.651531+00:00"
 }
