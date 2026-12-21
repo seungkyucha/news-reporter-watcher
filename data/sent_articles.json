@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "82065f97303ce2617de5f2684ffba0ba42d7cb4984f2e4f6e9f212729f3080d1",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "라인게임즈, 한배 탄 카카오게임즈서 270억원 투자받아",
-      "url": "https://n.news.naver.com/article/001/0016498424?type=journalists",
-      "published_at": "2026-12-14T17:05:05+09:00",
-      "sent_at": "2026-12-14T17:13:23.448228+09:00"
-    },
-    {
       "id": "523bb353281daf1dc1f88085b7c6b1aa502eeb33ba91f1df76eea61b039f3a05",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -523,5 +513,5 @@
       "sent_at": "2026-12-21T16:42:25.894924+09:00"
     }
   ],
-  "last_run_at": "2026-12-21T08:12:49.547505+00:00"
+  "last_run_at": "2026-12-21T08:17:53.520651+00:00"
 }
