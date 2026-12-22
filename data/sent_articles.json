@@ -1,46 +1,6 @@
 {
   "sent": [
     {
-      "id": "23f4ae06bd714e2b85e70524a89aa01d6bbb1e2f8f06454188bd94d66dc371ba",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "카카오게임즈, '드래곤 플라이트 키우기' 퍼블리싱 계약... 내년 글로벌 출시",
-      "url": "https://n.news.naver.com/article/030/0003497139?type=journalists",
-      "published_at": "2026-12-15T14:32:17+09:00",
-      "sent_at": "2026-12-15T14:43:28.526729+09:00"
-    },
-    {
-      "id": "39af7cb9ead50271f3fdb6e2980e4b77c2591cfbfcd4a5ce53f59e9a6c07376d",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "컴투스, 신작 '도원암귀 크림슨 인페르노' 일본 출시... 현지 시장 공략 본격화",
-      "url": "https://n.news.naver.com/article/030/0003497138?type=journalists",
-      "published_at": "2026-12-15T14:31:13+09:00",
-      "sent_at": "2026-12-15T14:43:31.056080+09:00"
-    },
-    {
-      "id": "bcc7683a045d98d183699c69f683af6bb3342ebed3bdbfb59cb0d0538847ad07",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "넥슨재단, 넥슨어린이통합케어센터에 운영기금 1억5000만원 전달",
-      "url": "https://n.news.naver.com/article/030/0003497136?type=journalists",
-      "published_at": "2026-12-15T23:59:59+09:00",
-      "sent_at": "2026-12-15T14:43:43.273207+09:00"
-    },
-    {
-      "id": "931e6240a876d0b3971557dc7a33fc9dc0ae936c022f663b3aa760ce7664ba40",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "[ICT 시사용어] 하네스 엔지니어링",
-      "url": "https://n.news.naver.com/article/030/0003497135?type=journalists",
-      "published_at": "2026-12-15T14:28:20+09:00",
-      "sent_at": "2026-12-15T14:43:45.765955+09:00"
-    },
-    {
       "id": "9f8510729442c99c80f995de78caa32390e3ba8c88f21ab67e5c08b24df24e18",
       "reporter": "박정은",
       "press": "전자신문",
@@ -535,5 +495,5 @@
       "sent_at": "2026-12-22T12:15:12.811345+09:00"
     }
   ],
-  "last_run_at": "2026-12-22T05:42:44.881613+00:00"
+  "last_run_at": "2026-12-22T05:47:48.728047+00:00"
 }
