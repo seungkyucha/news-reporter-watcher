@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "d69da4be5edc27f6fac1e0d37f9b70ecb9d987a9151375526a648e574c0704f4",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "카카오게임즈, '드래곤 플라이트 키우기' 퍼블리싱 계약",
-      "url": "https://n.news.naver.com/article/001/0016500126?type=journalists",
-      "published_at": "2026-12-15T23:59:59+09:00",
-      "sent_at": "2026-12-15T14:23:09.020797+09:00"
-    },
-    {
       "id": "23f4ae06bd714e2b85e70524a89aa01d6bbb1e2f8f06454188bd94d66dc371ba",
       "reporter": "박정은",
       "press": "전자신문",
@@ -545,5 +535,5 @@
       "sent_at": "2026-12-22T12:15:12.811345+09:00"
     }
   ],
-  "last_run_at": "2026-12-22T05:22:29.824764+00:00"
+  "last_run_at": "2026-12-22T05:27:33.503219+00:00"
 }
