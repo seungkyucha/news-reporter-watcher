@@ -521,7 +521,17 @@
       "url": "https://n.news.naver.com/article/001/0016512842?type=journalists",
       "published_at": "2026-12-22T23:59:59+09:00",
       "sent_at": "2026-12-22T08:16:48.354521+09:00"
+    },
+    {
+      "id": "cda9e3de0fa1b089626c464397e94033975fec8c858e950fc43a19f869daa105",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "카카오게임즈, 美디볼버와 '갓 세이브 버밍엄' 퍼블리싱 협력(종합)",
+      "url": "https://n.news.naver.com/article/001/0016513090?type=journalists",
+      "published_at": "2026-12-22T09:28:27+09:00",
+      "sent_at": "2026-12-22T09:37:53.813833+09:00"
     }
   ],
-  "last_run_at": "2026-12-22T00:32:46.181340+00:00"
+  "last_run_at": "2026-12-22T00:37:50.185892+00:00"
 }
