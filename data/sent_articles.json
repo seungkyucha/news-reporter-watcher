@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "523bb353281daf1dc1f88085b7c6b1aa502eeb33ba91f1df76eea61b039f3a05",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "'카트라이더' 서비스 종료 3년만에 부활 기지개…CBT 모집",
-      "url": "https://n.news.naver.com/article/001/0016499303?type=journalists",
-      "published_at": "2026-12-15T10:00:18+09:00",
-      "sent_at": "2026-12-15T10:19:15.671910+09:00"
-    },
-    {
       "id": "d69da4be5edc27f6fac1e0d37f9b70ecb9d987a9151375526a648e574c0704f4",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -533,5 +523,5 @@
       "sent_at": "2026-12-22T09:37:53.813833+09:00"
     }
   ],
-  "last_run_at": "2026-12-22T01:18:24.037537+00:00"
+  "last_run_at": "2026-12-22T01:23:28.352014+00:00"
 }
