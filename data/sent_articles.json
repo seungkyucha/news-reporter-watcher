@@ -521,7 +521,19 @@
       "url": "https://n.news.naver.com/article/001/0016513090?type=journalists",
       "published_at": "2026-12-22T09:28:27+09:00",
       "sent_at": "2026-12-22T09:37:53.813833+09:00"
+    },
+    {
+      "id": "57d097936653bae9422c00f483a893941723c611ae26767e92e39410f5cc3621",
+      "reporter": "서정근",
+      "press": "MTN",
+      "extra_channels": [
+        "seo"
+      ],
+      "title": "[단독]국세청, 엔씨 세무조사 돌입...구글-국내 게임사 '유착' 관련 조사...",
+      "url": "https://news.mtn.co.kr/article/2026122211261326788",
+      "published_at": "Tue, 22 Dec 2026 11:42:00 +0900",
+      "sent_at": "2026-12-22T11:44:34.684820+09:00"
     }
   ],
-  "last_run_at": "2026-12-22T02:39:26.526350+00:00"
+  "last_run_at": "2026-12-22T02:44:30.461940+00:00"
 }
