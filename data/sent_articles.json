@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "58b6cbef310790ca389a5a011102ba9bad6cfc777e42312d3fcaf6c0e5063241",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "KeSPA 선정 e스포츠 명예의 전당에 클로저·루시드 등 25명",
-      "url": "https://n.news.naver.com/article/001/0016502050?type=journalists",
-      "published_at": "2026-12-16T23:59:59+09:00",
-      "sent_at": "2026-12-16T10:53:22.586345+09:00"
-    },
-    {
       "id": "67d869dd1f5bd7aa12c2936e6c0c3b6191e170854ecf5e02beccfe296cc2d589",
       "reporter": "박정은",
       "press": "전자신문",
@@ -435,5 +425,5 @@
       "sent_at": "2026-12-22T17:04:50.345102+09:00"
     }
   ],
-  "last_run_at": "2026-12-23T01:52:16.474305+00:00"
+  "last_run_at": "2026-12-23T01:57:20.780574+00:00"
 }
