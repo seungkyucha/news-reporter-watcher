@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "30afc374d4ab386b8e7de5b715dcd73544cf3fb2e14f42a4f5dea943307ca3a0",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "스마일게이트, 개인정보 6953건 유출…“결제정보·주민등록번호 포함 안 돼”",
-      "url": "https://n.news.naver.com/article/030/0003497769?type=journalists",
-      "published_at": "2026-12-16T19:21:09+09:00",
-      "sent_at": "2026-12-16T19:37:17.174307+09:00"
-    },
-    {
       "id": "d096726a46a6bf73bbd75adf801761d19a4eee9d71c83c3d5b87e0c0ac5bd543",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -377,5 +367,5 @@
       "sent_at": "2026-12-23T16:07:10.067495+09:00"
     }
   ],
-  "last_run_at": "2026-12-23T10:35:20.740642+00:00"
+  "last_run_at": "2026-12-23T10:40:24.851650+00:00"
 }
