@@ -363,7 +363,19 @@
       "url": "https://n.news.naver.com/article/001/0016514933?type=journalists",
       "published_at": "2026-12-22T23:59:59+09:00",
       "sent_at": "2026-12-22T17:04:50.345102+09:00"
+    },
+    {
+      "id": "9c6bae254121ca531d7e916275ddb8bf2f8335993c5239158ba543c9c0fa187a",
+      "reporter": "서정근",
+      "press": "MTN",
+      "extra_channels": [
+        "seo"
+      ],
+      "title": "[단독]넥슨-EA, 'FC온라인' 배급계약 2028년 연말까지 연장...10년간 서비...",
+      "url": "https://news.mtn.co.kr/article/2026122311170961259",
+      "published_at": "Wed, 23 Dec 2026 16:06:00 +0900",
+      "sent_at": "2026-12-23T16:07:10.067495+09:00"
     }
   ],
-  "last_run_at": "2026-12-23T07:02:01.330231+00:00"
+  "last_run_at": "2026-12-23T07:07:05.380869+00:00"
 }
