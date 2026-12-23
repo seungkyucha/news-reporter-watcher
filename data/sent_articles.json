@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "7ffcc22227b0d9fbe8d23a2008a42cea95adfcf2bb5eede1e4957358f826aca9",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "로블록스 \"상위 100개 게임 중 80%가 AI 사용해 개발\"",
-      "url": "https://n.news.naver.com/article/001/0016501921?type=journalists",
-      "published_at": "2026-12-16T10:01:22+09:00",
-      "sent_at": "2026-12-16T10:12:35.092590+09:00"
-    },
-    {
       "id": "58b6cbef310790ca389a5a011102ba9bad6cfc777e42312d3fcaf6c0e5063241",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -445,5 +435,5 @@
       "sent_at": "2026-12-22T17:04:50.345102+09:00"
     }
   ],
-  "last_run_at": "2026-12-23T01:11:39.342707+00:00"
+  "last_run_at": "2026-12-23T01:16:43.668249+00:00"
 }
