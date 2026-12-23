@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "1df41472c50745b8f8f70c3c4359808304b82378dfd00ab86c4981bbdbd38539",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "시프트업 '니케', 4년간 누적 매출 2조…韓 서브컬처 게임 최초",
-      "url": "https://n.news.naver.com/article/001/0016501780?type=journalists",
-      "published_at": "2026-12-16T23:59:59+09:00",
-      "sent_at": "2026-12-16T09:57:18.101888+09:00"
-    },
-    {
       "id": "7ffcc22227b0d9fbe8d23a2008a42cea95adfcf2bb5eede1e4957358f826aca9",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -455,5 +445,5 @@
       "sent_at": "2026-12-22T17:04:50.345102+09:00"
     }
   ],
-  "last_run_at": "2026-12-23T00:56:26.237169+00:00"
+  "last_run_at": "2026-12-23T01:01:30.712217+00:00"
 }
