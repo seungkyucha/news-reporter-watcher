@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "d096726a46a6bf73bbd75adf801761d19a4eee9d71c83c3d5b87e0c0ac5bd543",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "로블록스 '라이벌즈', e스포츠 네이션스컵 공식 종목 합류",
-      "url": "https://n.news.naver.com/article/001/0016503837?type=journalists",
-      "published_at": "2026-12-17T01:00:00+09:00",
-      "sent_at": "2026-12-17T01:12:38.219110+09:00"
-    },
-    {
       "id": "4db0b90a2259d10e88dd2022669dd533c943a7d47fcb92b160ef9386330d1cc6",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -367,5 +357,5 @@
       "sent_at": "2026-12-23T16:07:10.067495+09:00"
     }
   ],
-  "last_run_at": "2026-12-23T16:10:49.552277+00:00"
+  "last_run_at": "2026-12-23T16:15:54.219688+00:00"
 }
