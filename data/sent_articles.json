@@ -1,36 +1,6 @@
 {
   "sent": [
     {
-      "id": "7a824dcab7e9855f4b0cbb232bd5d10bae518f0d18cc07b2606e93eec6c88150",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "로블록스, 성인 이용자 늘고 K팝 인기... 게임 넘어 글로벌 문화 플랫폼으로",
-      "url": "https://n.news.naver.com/article/030/0003497619?type=journalists",
-      "published_at": "2026-12-16T14:15:14+09:00",
-      "sent_at": "2026-12-16T14:27:02.387592+09:00"
-    },
-    {
-      "id": "f358cf77ea0234e3c7b881ef8d9f9d8b2d89398a5e468a9e5db3a2d418e60994",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "넵튠 '총잡이 고양이', 누적 매출 350억원·다운로드 800만 돌파",
-      "url": "https://n.news.naver.com/article/030/0003497617?type=journalists",
-      "published_at": "2026-12-16T14:14:17+09:00",
-      "sent_at": "2026-12-16T14:27:05.047163+09:00"
-    },
-    {
-      "id": "b2a10acb7f60765f51d873aab5302a2e2d58dbc6c0bffcbb20330c7e51875583",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "네오위즈, '히든카드' 데어락스튜디오... 미래 IP 만들 '취향狂 디렉터' 발굴",
-      "url": "https://n.news.naver.com/article/030/0003497616?type=journalists",
-      "published_at": "2026-12-16T14:12:19+09:00",
-      "sent_at": "2026-12-16T14:27:07.734307+09:00"
-    },
-    {
       "id": "0c25694f19a24b02eb94975e58a802f3ad957417260b3b59520fc68ea412f365",
       "reporter": "박정은",
       "press": "전자신문",
@@ -415,5 +385,5 @@
       "sent_at": "2026-12-22T17:04:50.345102+09:00"
     }
   ],
-  "last_run_at": "2026-12-23T05:25:39.737960+00:00"
+  "last_run_at": "2026-12-23T05:30:44.081229+00:00"
 }
