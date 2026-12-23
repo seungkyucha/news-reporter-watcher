@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "67d869dd1f5bd7aa12c2936e6c0c3b6191e170854ecf5e02beccfe296cc2d589",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "2026 e스포츠 명예의 전당 헌액식 개최... 페이커·케리아 등 스타즈 6명 선정",
-      "url": "https://n.news.naver.com/article/030/0003497603?type=journalists",
-      "published_at": "2026-12-16T13:56:17+09:00",
-      "sent_at": "2026-12-16T14:16:31.159084+09:00"
-    },
-    {
       "id": "7a824dcab7e9855f4b0cbb232bd5d10bae518f0d18cc07b2606e93eec6c88150",
       "reporter": "박정은",
       "press": "전자신문",
@@ -425,5 +415,5 @@
       "sent_at": "2026-12-22T17:04:50.345102+09:00"
     }
   ],
-  "last_run_at": "2026-12-23T05:15:31.508458+00:00"
+  "last_run_at": "2026-12-23T05:20:35.582502+00:00"
 }
