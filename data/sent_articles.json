@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "4230a478335d56dd1a4eac7ef7e8293af0765023a86f88bf4881cce45b2633c8",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "펄어비스, 5년 만에 '도깨비' 베일 벗었다... 2028년 출시 목표 유지",
-      "url": "https://n.news.naver.com/article/030/0003498010?type=journalists",
-      "published_at": "2026-12-17T13:28:24+09:00",
-      "sent_at": "2026-12-17T13:45:12.052197+09:00"
-    },
-    {
       "id": "deb102cbe677bb10b334b8c08b5fcb1d52138eb2011660fb9e23a29dfee8a726",
       "reporter": "박정은",
       "press": "전자신문",
@@ -257,5 +247,5 @@
       "sent_at": "2026-12-23T16:07:10.067495+09:00"
     }
   ],
-  "last_run_at": "2026-12-24T04:41:31.537229+00:00"
+  "last_run_at": "2026-12-24T04:46:35.008185+00:00"
 }
