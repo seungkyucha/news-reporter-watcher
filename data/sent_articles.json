@@ -1,36 +1,6 @@
 {
   "sent": [
     {
-      "id": "b242ac1d2c5179cbcc2a7c12550ea8383d8f061fa1bc81dddb8ebd11788d3130",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "앵커노드·업스테이지, 'AI 게임 에셋 벤치마크' 오픈소스 공개",
-      "url": "https://n.news.naver.com/article/030/0003497962?type=journalists",
-      "published_at": "2026-12-17T11:09:12+09:00",
-      "sent_at": "2026-12-17T11:23:05.918535+09:00"
-    },
-    {
-      "id": "aff102d165e5718e457ef162cbbdddd5080025a2d9a7674efa97724db62c7268",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "로블록스, 글로벌 e스포츠 시장 진출... '라이벌' 네이션스컵 정식 종목 채택",
-      "url": "https://n.news.naver.com/article/030/0003497961?type=journalists",
-      "published_at": "2026-12-17T11:08:14+09:00",
-      "sent_at": "2026-12-17T11:23:09.231997+09:00"
-    },
-    {
-      "id": "a3786782bd149f252d21faa20f036bf82b64332f0b9050431d8f79d004d9824f",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "엔씨, 임직원 기부 물품·IT기기 1867점 아름다운가게 전달",
-      "url": "https://n.news.naver.com/article/030/0003497956?type=journalists",
-      "published_at": "2026-12-17T11:06:18+09:00",
-      "sent_at": "2026-12-17T11:23:12.393028+09:00"
-    },
-    {
       "id": "eb2ee393573522a4944740e73b2b7782abaf807fb21479fb48d78c4cbbb8991a",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -297,5 +267,5 @@
       "sent_at": "2026-12-23T16:07:10.067495+09:00"
     }
   ],
-  "last_run_at": "2026-12-24T02:19:38.989130+00:00"
+  "last_run_at": "2026-12-24T02:24:42.794486+00:00"
 }
