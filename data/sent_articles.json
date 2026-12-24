@@ -1,36 +1,6 @@
 {
   "sent": [
     {
-      "id": "d198456e7d13333af90510bcef573f3e2d38bbd8769271784b563020f0f0e6e4",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "카카오게임즈, '도깨비의세계' 전통문화 협업 컬렉션 공예트렌드페어 전시",
-      "url": "https://n.news.naver.com/article/030/0003497955?type=journalists",
-      "published_at": "2026-12-17T11:05:12+09:00",
-      "sent_at": "2026-12-17T11:12:39.865337+09:00"
-    },
-    {
-      "id": "7047ce10c4ba7893c681de6b4cf4b2290f43f80c53b84610212517f30a0a7d07",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "스마일게이트 스토브, 서울 배경 인디게임 '크로노 서울' 글로벌 퍼블리싱 계약",
-      "url": "https://n.news.naver.com/article/030/0003497953?type=journalists",
-      "published_at": "2026-12-17T23:59:59+09:00",
-      "sent_at": "2026-12-17T11:12:52.198425+09:00"
-    },
-    {
-      "id": "65cf2f964807e29dafb186e2670c05ecf34768467408579c846c414386b57dc1",
-      "reporter": "박정은",
-      "press": "전자신문",
-      "extra_channels": [],
-      "title": "크래프톤, 배틀그라운드 모바일 학교대항전 '2026 치킨 교전' 결선 개최",
-      "url": "https://n.news.naver.com/article/030/0003497945?type=journalists",
-      "published_at": "2026-12-17T11:01:09+09:00",
-      "sent_at": "2026-12-17T11:12:54.744981+09:00"
-    },
-    {
       "id": "b242ac1d2c5179cbcc2a7c12550ea8383d8f061fa1bc81dddb8ebd11788d3130",
       "reporter": "박정은",
       "press": "전자신문",
@@ -327,5 +297,5 @@
       "sent_at": "2026-12-23T16:07:10.067495+09:00"
     }
   ],
-  "last_run_at": "2026-12-24T02:09:28.112904+00:00"
+  "last_run_at": "2026-12-24T02:14:31.780123+00:00"
 }
