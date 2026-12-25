@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "a79eeef0c9804cd5873bb6d72e5519803239a45a42c000df2cabe6aab548f4b3",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "주식회사 원, 원스토어 100% 자회사로 편입",
-      "url": "https://n.news.naver.com/article/001/0016507289?type=journalists",
-      "published_at": "2026-12-18T11:06:17+09:00",
-      "sent_at": "2026-12-18T11:25:36.836067+09:00"
-    },
-    {
       "id": "77b14a448c7b84e9cf9fc9dc2396b1ce7ee0c68bca970e36a68f0c4844696987",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -175,5 +165,5 @@
       "sent_at": "2026-12-23T16:07:10.067495+09:00"
     }
   ],
-  "last_run_at": "2026-12-25T02:20:46.507545+00:00"
+  "last_run_at": "2026-12-25T02:25:50.703677+00:00"
 }
