@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "5f6cc35f3a4db93a7c9ceb51b2c8b6f229b586de009ee6bc3fe79a2026b6f3e2",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "넥슨 'FC 온라인' 2027년 로드맵 공개…e스포츠와 연계 콘텐츠",
-      "url": "https://n.news.naver.com/article/001/0016508034?type=journalists",
-      "published_at": "2026-12-18T23:59:59+09:00",
-      "sent_at": "2026-12-18T16:15:19.198912+09:00"
-    },
-    {
       "id": "bb6cd58e4f0becf7c8144aaf4de5d73a0741d83f1a7257f8ef7d1a356e1aa535",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -155,5 +145,5 @@
       "sent_at": "2026-12-23T16:07:10.067495+09:00"
     }
   ],
-  "last_run_at": "2026-12-25T07:14:56.309677+00:00"
+  "last_run_at": "2026-12-25T07:20:00.328356+00:00"
 }
