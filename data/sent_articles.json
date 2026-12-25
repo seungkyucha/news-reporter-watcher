@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "d6aa5bbc6c9c12007272a885e00c8ad922d16d3a955c4b67267903ec223f1a43",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "게임특위 출신 문체장관 탄생…'진흥책 나올까' 업계 기대감",
-      "url": "https://n.news.naver.com/article/001/0016508630?type=journalists",
-      "published_at": "2026-12-19T07:01:01+09:00",
-      "sent_at": "2026-12-19T07:17:16.892218+09:00"
-    },
-    {
       "id": "4a29b58aa5b5c04278a319a89e142bb6fe3aea7b1fd975f2b5191b1c57b02ffe",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -135,5 +125,5 @@
       "sent_at": "2026-12-23T16:07:10.067495+09:00"
     }
   ],
-  "last_run_at": "2026-12-25T22:13:37.458089+00:00"
+  "last_run_at": "2026-12-25T22:18:41.656251+00:00"
 }
