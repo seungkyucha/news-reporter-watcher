@@ -123,7 +123,17 @@
       "url": "https://news.mtn.co.kr/article/2026122311170961259",
       "published_at": "Wed, 23 Dec 2026 16:06:00 +0900",
       "sent_at": "2026-12-23T16:07:10.067495+09:00"
+    },
+    {
+      "id": "f067b06e899ce9ab00afeb0e26e12ff8426bdde14237232ce1d85b8f000898ac",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "[게임위드인] 신작 쏟아지는 2027년, K게임 전환점 될까",
+      "url": "https://n.news.naver.com/article/001/0016520840?type=journalists",
+      "published_at": "2026-12-26T11:00:01+09:00",
+      "sent_at": "2026-12-26T11:17:17.228486+09:00"
     }
   ],
-  "last_run_at": "2026-12-26T02:12:07.884105+00:00"
+  "last_run_at": "2026-12-26T02:17:11.887042+00:00"
 }
