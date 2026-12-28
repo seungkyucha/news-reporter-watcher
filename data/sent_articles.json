@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "47fbc85c8db05a2e195c78143215b4ed97295c3669e92e02d4dae5d459cfc634",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "카카오게임즈, 자회사 신작 '갓 세이브 버밍엄' 퍼블리싱 해지",
-      "url": "https://n.news.naver.com/article/001/0016512842?type=journalists",
-      "published_at": "2026-12-22T23:59:59+09:00",
-      "sent_at": "2026-12-22T08:16:48.354521+09:00"
-    },
-    {
       "id": "cda9e3de0fa1b089626c464397e94033975fec8c858e950fc43a19f869daa105",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -95,5 +85,5 @@
       "sent_at": "2026-12-28T10:04:57.490979+09:00"
     }
   ],
-  "last_run_at": "2026-12-28T23:14:58.032061+00:00"
+  "last_run_at": "2026-12-28T23:20:02.261617+00:00"
 }
