@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "58a8233e11f71d8fdb33bbab15fa97860d31bdbd0fa0601af3bcf91938b1eb5d",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장",
-      "url": "https://n.news.naver.com/article/001/0016512282?type=journalists",
-      "published_at": "2026-12-21T16:29:28+09:00",
-      "sent_at": "2026-12-21T16:42:25.894924+09:00"
-    },
-    {
       "id": "47fbc85c8db05a2e195c78143215b4ed97295c3669e92e02d4dae5d459cfc634",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -105,5 +95,5 @@
       "sent_at": "2026-12-28T10:04:57.490979+09:00"
     }
   ],
-  "last_run_at": "2026-12-28T07:40:58.385036+00:00"
+  "last_run_at": "2026-12-28T07:46:01.983049+00:00"
 }
