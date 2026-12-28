@@ -93,7 +93,17 @@
       "url": "https://n.news.naver.com/article/001/0016520840?type=journalists",
       "published_at": "2026-12-26T11:00:01+09:00",
       "sent_at": "2026-12-26T11:17:17.228486+09:00"
+    },
+    {
+      "id": "38f8f80ed29955852b7aea1bc7839c1e85d5c5a2e554a729cf8cd3ca30aec8a6",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "\"게임 이용자 뇌 반응, 숏폼 시청자와 달라\"",
+      "url": "https://n.news.naver.com/article/001/0016522584?type=journalists",
+      "published_at": "2026-12-28T09:34:54+09:00",
+      "sent_at": "2026-12-28T09:44:37.791517+09:00"
     }
   ],
-  "last_run_at": "2026-12-28T00:39:27.170602+00:00"
+  "last_run_at": "2026-12-28T00:44:31.807253+00:00"
 }
