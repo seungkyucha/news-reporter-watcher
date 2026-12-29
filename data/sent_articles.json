@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "ebd0d25967ce52a8ff3a5dc2b5ac28e6e56df3c1edf252d7db538bc3ed7b77c2",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "네이버 치지직, 작년 e스포츠 시청 점유율서 SOOP 앞서",
-      "url": "https://n.news.naver.com/article/001/0016513851?type=journalists",
-      "published_at": "2026-12-22T23:59:59+09:00",
-      "sent_at": "2026-12-22T12:15:12.811345+09:00"
-    },
-    {
       "id": "906d145b36dbd127ab2d182aeeb7b375035b4187139e75c3571d3914b9d49a8c",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -63,5 +53,5 @@
       "sent_at": "2026-12-28T10:04:57.490979+09:00"
     }
   ],
-  "last_run_at": "2026-12-29T03:13:55.965118+00:00"
+  "last_run_at": "2026-12-29T03:18:59.962412+00:00"
 }
