@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "906d145b36dbd127ab2d182aeeb7b375035b4187139e75c3571d3914b9d49a8c",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "펄어비스, 1천억원 규모 자사주 소각…\"기업가치 제고\"",
-      "url": "https://n.news.naver.com/article/001/0016514933?type=journalists",
-      "published_at": "2026-12-22T23:59:59+09:00",
-      "sent_at": "2026-12-22T17:04:50.345102+09:00"
-    },
-    {
       "id": "9c6bae254121ca531d7e916275ddb8bf2f8335993c5239158ba543c9c0fa187a",
       "reporter": "서정근",
       "press": "MTN",
@@ -53,5 +43,5 @@
       "sent_at": "2026-12-28T10:04:57.490979+09:00"
     }
   ],
-  "last_run_at": "2026-12-29T08:02:39.246824+00:00"
+  "last_run_at": "2026-12-29T08:07:56.794310+00:00"
 }
