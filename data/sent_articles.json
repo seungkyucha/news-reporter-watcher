@@ -61,7 +61,17 @@
       "url": "https://n.news.naver.com/article/001/0016526971?type=journalists",
       "published_at": "2026-12-30T23:59:59+09:00",
       "sent_at": "2026-12-30T09:13:41.116641+09:00"
+    },
+    {
+      "id": "7b648de58ad3e02e75d6b763085e54e3ffd7125044218b360b03670cadf881b6",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "네오위즈 '피망' 회원번호·연계정보 등 유출…5만7천명 규모(종합)",
+      "url": "https://n.news.naver.com/article/001/0016527085?type=journalists",
+      "published_at": "2026-12-30T09:42:26+09:00",
+      "sent_at": "2026-12-30T09:54:18.165980+09:00"
     }
   ],
-  "last_run_at": "2026-12-30T00:49:09.309980+00:00"
+  "last_run_at": "2026-12-30T00:54:13.370544+00:00"
 }
