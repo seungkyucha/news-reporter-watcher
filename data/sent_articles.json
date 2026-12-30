@@ -41,7 +41,27 @@
       "url": "https://n.news.naver.com/article/001/0016522658?type=journalists",
       "published_at": "2026-12-28T09:47:15+09:00",
       "sent_at": "2026-12-28T10:04:57.490979+09:00"
+    },
+    {
+      "id": "4154e708582c0fb558a6dbf21d67d1213421ae6fabe9bd7acd0ba76dc9c5024f",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "네오위즈 '피망' 회원번호·연계정보 등 유출…신고 18일뒤 공지",
+      "url": "https://n.news.naver.com/article/001/0016526989?type=journalists",
+      "published_at": "2026-12-30T23:59:59+09:00",
+      "sent_at": "2026-12-30T09:13:28.476297+09:00"
+    },
+    {
+      "id": "a588f1251e991335fa5bb74c0588a6e8bd5737554391f67c4bbbfd20fd51145e",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "위메이드, 중국계 컨소시엄에 인수 완료…'미르' IP 향방 관심",
+      "url": "https://n.news.naver.com/article/001/0016526971?type=journalists",
+      "published_at": "2026-12-30T23:59:59+09:00",
+      "sent_at": "2026-12-30T09:13:41.116641+09:00"
     }
   ],
-  "last_run_at": "2026-12-30T00:08:08.658229+00:00"
+  "last_run_at": "2026-12-30T00:13:12.950446+00:00"
 }
