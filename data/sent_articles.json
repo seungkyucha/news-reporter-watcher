@@ -71,7 +71,27 @@
       "url": "https://n.news.naver.com/article/001/0016527085?type=journalists",
       "published_at": "2026-12-30T09:42:26+09:00",
       "sent_at": "2026-12-30T09:54:18.165980+09:00"
+    },
+    {
+      "id": "2a4d837a4155f0e0b0e0142de30143a91b048102fa0385c912b86351664c3384",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "[게임스냅] 라이온하트스튜디오, 임직원 바자회 수익금 2천만원 기부",
+      "url": "https://n.news.naver.com/article/001/0016527340?type=journalists",
+      "published_at": "2026-12-30T10:34:50+09:00",
+      "sent_at": "2026-12-30T10:45:06.946600+09:00"
+    },
+    {
+      "id": "170161b51597bcce37b2ec6308d6221a02118eee1a17d347f00b262a6dda99b2",
+      "reporter": "김주환",
+      "press": "연합뉴스",
+      "extra_channels": [],
+      "title": "T1, OHTNYC와 협업 컬렉션 '스타바운드' 출시",
+      "url": "https://n.news.naver.com/article/001/0016527333?type=journalists",
+      "published_at": "2026-12-30T10:33:22+09:00",
+      "sent_at": "2026-12-30T10:45:09.615408+09:00"
     }
   ],
-  "last_run_at": "2026-12-30T01:39:56.719254+00:00"
+  "last_run_at": "2026-12-30T01:45:01.150790+00:00"
 }
