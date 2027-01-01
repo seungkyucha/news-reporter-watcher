@@ -139,7 +139,17 @@
       "url": "https://n.news.naver.com/article/030/0003502882?type=journalists",
       "published_at": "2027-01-01T13:25:12+09:00",
       "sent_at": "2027-01-01T13:36:14.273490+09:00"
+    },
+    {
+      "id": "9b733040ca8a4e3d44d3784a8777566c5dc927bd127c1f7ab9e7082ea747aed3",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "송병준 컴투스 의장, 30년 전 설립한 서울대 창업동아리서 후배 창업가 격려",
+      "url": "https://n.news.naver.com/article/030/0003502884?type=journalists",
+      "published_at": "2027-01-01T23:59:59+09:00",
+      "sent_at": "2027-01-01T13:46:38.612431+09:00"
     }
   ],
-  "last_run_at": "2027-01-01T04:41:17.234837+00:00"
+  "last_run_at": "2027-01-01T04:46:24.932938+00:00"
 }
