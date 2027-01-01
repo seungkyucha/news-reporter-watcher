@@ -99,7 +99,37 @@
       "url": "https://n.news.naver.com/article/030/0003502878?type=journalists",
       "published_at": "2027-01-01T13:03:12+09:00",
       "sent_at": "2027-01-01T13:15:47.273570+09:00"
+    },
+    {
+      "id": "230054c848f6785690cc2bd6d71e86849a4c01fe958857b43f8817b5009078a5",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "강유정 문체부 장관 “K-콘텐츠 국가전략산업 육성... 문화 양극화 해소”",
+      "url": "https://n.news.naver.com/article/030/0003502880?type=journalists",
+      "published_at": "2027-01-01T13:10:17+09:00",
+      "sent_at": "2027-01-01T13:25:58.218738+09:00"
+    },
+    {
+      "id": "3f02144e814eba5c143fffcbc271e03adcd7473593e6defd2c8b8b7718e5b23f",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "김성수 SK브로드밴드 사장 “AI로 사업구조 혁신... 새로운 30년 열자”",
+      "url": "https://n.news.naver.com/article/030/0003502879?type=journalists",
+      "published_at": "2027-01-01T13:05:12+09:00",
+      "sent_at": "2027-01-01T13:26:00.760983+09:00"
+    },
+    {
+      "id": "1052a0a0be9e2aaebb1e7153924d42bc0d743227764cca4b09ed200df4530dfe",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "정재헌 SK텔레콤 대표 “통신 AX 혁신... AI 사업화 결실 맺자”",
+      "url": "https://n.news.naver.com/article/030/0003502877?type=journalists",
+      "published_at": "2027-01-01T13:00:18+09:00",
+      "sent_at": "2027-01-01T13:26:03.328597+09:00"
     }
   ],
-  "last_run_at": "2027-01-01T04:20:50.484808+00:00"
+  "last_run_at": "2027-01-01T04:25:54.338907+00:00"
 }
