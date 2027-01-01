@@ -129,7 +129,17 @@
       "url": "https://n.news.naver.com/article/030/0003502877?type=journalists",
       "published_at": "2027-01-01T13:00:18+09:00",
       "sent_at": "2027-01-01T13:26:03.328597+09:00"
+    },
+    {
+      "id": "49b7546a9e456e437eeb73a7ebbee112162a068a012063a42af77aa23195243b",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "“랭킹 1위가 운영자 계정”... 한국게임이용자협회, '거상' 운영사 공정위 신고",
+      "url": "https://n.news.naver.com/article/030/0003502882?type=journalists",
+      "published_at": "2027-01-01T13:25:12+09:00",
+      "sent_at": "2027-01-01T13:36:14.273490+09:00"
     }
   ],
-  "last_run_at": "2027-01-01T04:31:06.317504+00:00"
+  "last_run_at": "2027-01-01T04:36:10.368416+00:00"
 }
