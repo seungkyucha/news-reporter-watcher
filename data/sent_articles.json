@@ -89,7 +89,17 @@
       "url": "https://n.news.naver.com/article/001/0016528556?type=journalists",
       "published_at": "2026-12-30T16:15:55+09:00",
       "sent_at": "2026-12-30T16:35:41.842909+09:00"
+    },
+    {
+      "id": "6d2ceaee5a770e8a20fe765f75a58d5d4147147092dddf0c45142a93fd2267c1",
+      "reporter": "박정은",
+      "press": "전자신문",
+      "extra_channels": [],
+      "title": "장현국 원 대표 “적극적 M&A로 AI·블록체인 대전환 선도”",
+      "url": "https://n.news.naver.com/article/030/0003502878?type=journalists",
+      "published_at": "2027-01-01T13:03:12+09:00",
+      "sent_at": "2027-01-01T13:15:47.273570+09:00"
     }
   ],
-  "last_run_at": "2027-01-01T04:10:38.189875+00:00"
+  "last_run_at": "2027-01-01T04:15:41.868466+00:00"
 }
