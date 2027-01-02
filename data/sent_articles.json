@@ -1,16 +1,6 @@
 {
   "sent": [
     {
-      "id": "f067b06e899ce9ab00afeb0e26e12ff8426bdde14237232ce1d85b8f000898ac",
-      "reporter": "김주환",
-      "press": "연합뉴스",
-      "extra_channels": [],
-      "title": "[게임위드인] 신작 쏟아지는 2027년, K게임 전환점 될까",
-      "url": "https://n.news.naver.com/article/001/0016520840?type=journalists",
-      "published_at": "2026-12-26T11:00:01+09:00",
-      "sent_at": "2026-12-26T11:17:17.228486+09:00"
-    },
-    {
       "id": "38f8f80ed29955852b7aea1bc7839c1e85d5c5a2e554a729cf8cd3ca30aec8a6",
       "reporter": "김주환",
       "press": "연합뉴스",
@@ -161,5 +151,5 @@
       "sent_at": "2027-01-02T06:46:51.547422+09:00"
     }
   ],
-  "last_run_at": "2027-01-02T02:15:54.724539+00:00"
+  "last_run_at": "2027-01-02T02:20:59.098226+00:00"
 }
